@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payload Catalog",
-  "icons_url": "icons.json?v=5a168539727a2cac",
+  "icons_url": "icons.json?v=5f5746c7f9b7819b",
   "payloads": [
     {
       "id": "fps-monitor-panel",
@@ -836,8 +836,8 @@
       "icon_key": "titan-core"
     },
     {
-      "id": "ps5-disk-space-analyzer",
-      "name": "ps5-disk-space-analyzer",
+      "id": "disk-space-analyzer",
+      "name": "Disk Space Analyzer",
       "filename": "ps5-disk-space-analyzer_v1.0.1.elf",
       "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-disk-space-analyzer_v1.0.1.elf",
       "source": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases",
@@ -847,7 +847,7 @@
       "version": "v1.0.1",
       "category": "Files & Saves",
       "checksum": "c83c85963b798f0a1a5d8774e732c02cabc1f5cb5855b285c08d585f290ac037",
-      "icon_key": "ps5-disk-space-analyzer"
+      "icon_key": "disk-space-analyzer"
     },
     {
       "id": "prefbar",

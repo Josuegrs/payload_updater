@@ -31,6 +31,7 @@ https://raw.githubusercontent.com/Josuegrs/payload_updater/main/payloads-extra.j
 - [ItsBlurf / BFpilot](https://github.com/ItsBlurf/BFpilot) - **BFpilot**
 - [XXD3V3L0P3RXX / BlackwireSMB](https://github.com/XXD3V3L0P3RXX/BlackwireSMB) - **Blackwire SMB**
 - [notmaj0r / CheatRunner](https://github.com/notmaj0r/CheatRunner) - **CheatRunner**
+- [igorwojda / ps5-disk-space-analyzer](https://github.com/igorwojda/ps5-disk-space-analyzer) - **Disk Space Analyzer**
 - [oso7735 / DriveHop](https://github.com/oso7735/DriveHop) - **DriveHop**
 - [ps5-payload-dev / elfldr](https://github.com/ps5-payload-dev/elfldr) - **elfldr**
 - [etaHEN / etaHEN](https://github.com/etaHEN/etaHEN) - **etaHEN**
@@ -68,7 +69,6 @@ https://raw.githubusercontent.com/Josuegrs/payload_updater/main/payloads-extra.j
 - [holdmysocks / ps5-tailscale](https://github.com/holdmysocks/ps5-tailscale) - **PS5 Tailscale**
 - [EchoStretch / ps5-app-dumper](https://github.com/EchoStretch/ps5-app-dumper) - **ps5-app-dumper**
 - [kerrdec97 / ps5-date-time-sync](https://github.com/kerrdec97/ps5-date-time-sync) - **ps5-date-time-sync**
-- [igorwojda / ps5-disk-space-analyzer](https://github.com/igorwojda/ps5-disk-space-analyzer) - **ps5-disk-space-analyzer**
 - [quer3q / ps5-dump-forge](https://github.com/quer3q/ps5-dump-forge) - **ps5-dump-forge**
 - [Marice / ps5-exporter](https://github.com/Marice/ps5-exporter) - **ps5-exporter**
 - [Marice / ps5-homeassistant](https://github.com/Marice/ps5-homeassistant) - **ps5-homeassistant**
