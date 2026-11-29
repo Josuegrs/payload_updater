@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payload Catalog",
-  "icons_url": "icons.json?v=1156e0a313edcc2d",
+  "icons_url": "icons.json?v=5a168539727a2cac",
   "payloads": [
     {
       "id": "fps-monitor-panel",
@@ -60,15 +60,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-12.6.43.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.43/ps5upload-12.6.43.elf",
+      "filename": "ps5upload-13.0.6.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.6/ps5upload-13.0.6.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.43/ps5upload-12.6.43.elf",
-      "version": "v12.6.43",
-      "last_update": "2026-11-27",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.6/ps5upload-13.0.6.elf",
+      "version": "v13.0.6",
+      "last_update": "2026-11-29",
       "category": "Networking & Servers",
       "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
-      "checksum": "8b8bfc0fcdf74e92a6a0c1eb934ead27b94a4cb75f0ff09658a3b7d1cc599a7f",
+      "checksum": "535bbe7583a0da07e74ee85e9adf797c0f8fddb5885947a36fc3384bfd6dfaec",
       "icon_key": "ps5upload"
     },
     {
@@ -452,29 +452,29 @@
     {
       "id": "ps5-dump-forge",
       "name": "ps5-dump-forge",
-      "filename": "ps5-dump-forge-0.6.0-ps5.elf",
-      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.0/ps5-dump-forge-0.6.0-ps5.elf",
+      "filename": "ps5-dump-forge-0.6.1-ps5.elf",
+      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.1/ps5-dump-forge-0.6.1-ps5.elf",
       "source": "https://github.com/quer3q/ps5-dump-forge/releases",
-      "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.0/ps5-dump-forge-0.6.0-ps5.elf",
-      "version": "v0.6.0",
-      "last_update": "2026-11-26",
+      "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.1/ps5-dump-forge-0.6.1-ps5.elf",
+      "version": "v0.6.1",
+      "last_update": "2026-11-29",
       "category": "Utilities & Tools",
       "description": "ps5-dump-forge",
-      "checksum": "420265c626d517ed433ecf360092dc28e1061fd0ac29346de488c41cde3ac0d2",
+      "checksum": "58de06dfbdc47d31b5b920431fb81505a25776acb35f6276cd3f2b43a5385bac",
       "icon_key": "ps5-dump-forge"
     },
     {
       "id": "kraken-mount",
       "name": "Kraken Mount",
       "filename": "kraken-mount.elf",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.2/kraken-mount.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.3/kraken-mount.elf",
       "source": "https://github.com/quer3q/kraken-mount/releases",
-      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.2/kraken-mount.elf",
-      "version": "v0.4.2",
-      "last_update": "2026-11-27",
+      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.3/kraken-mount.elf",
+      "version": "v0.4.3",
+      "last_update": "2026-11-29",
       "category": "Utilities & Tools",
       "description": "A PS5 game mounter for debug PKG files and plain, zstd, or LZ4 game folders",
-      "checksum": "4d4ec0fc2b436d7be3e9d573dc63e6c94c64eac0d72c08aa15fe54446a19201f",
+      "checksum": "36cd0ce5c1e1be00ffaa78593dd3d073d86fa1ccbddc713ed95c36dd9587339a",
       "icon_key": "kraken-mount"
     },
     {
@@ -757,14 +757,14 @@
       "id": "ps5save",
       "name": "PS5Save",
       "filename": "backup.elf",
-      "url": "https://github.com/heni0xyz/PS5Save/releases/download/v3/backup.elf",
+      "url": "https://github.com/heni0xyz/PS5Save/releases/download/v4/backup.elf",
       "source": "https://github.com/heni0xyz/PS5Save/releases",
-      "source_direct": "https://github.com/heni0xyz/PS5Save/releases/download/v3/backup.elf",
-      "version": "v3",
-      "last_update": "2026-11-15",
+      "source_direct": "https://github.com/heni0xyz/PS5Save/releases/download/v4/backup.elf",
+      "version": "v4",
+      "last_update": "2026-11-29",
       "category": "Utilities & Tools",
       "description": "USB save backup utility for jailbroken PS5s",
-      "checksum": "06897d7fb166c37329e6ac6c8904225abba03e847a5f705bf2c93963b1402794",
+      "checksum": "4ad1d8c60e62a0a8a1e55c5241116e9b5a6e7e14f7989e7fa3b62ef862e0e844",
       "icon_key": "ps5save"
     },
     {
@@ -834,6 +834,62 @@
       "description": "A PS5 game workspace with native FPKG mounting, USB installation, live diagnostics and a multilingual web interface",
       "checksum": "50f074700fc4f427ae87fb2cb986ad07d633ef01799077953817a6ffded7f91d",
       "icon_key": "titan-core"
+    },
+    {
+      "id": "ps5-disk-space-analyzer",
+      "name": "ps5-disk-space-analyzer",
+      "filename": "ps5-disk-space-analyzer_v1.0.1.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-disk-space-analyzer_v1.0.1.elf",
+      "source": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases",
+      "source_direct": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.0.1/disk-space-analyzer-v1.0.1.elf",
+      "description": "Storage usage by folder, game and file; delete, move, export report",
+      "last_update": "2026-11-29",
+      "version": "v1.0.1",
+      "category": "Files & Saves",
+      "checksum": "c83c85963b798f0a1a5d8774e732c02cabc1f5cb5855b285c08d585f290ac037",
+      "icon_key": "ps5-disk-space-analyzer"
+    },
+    {
+      "id": "prefbar",
+      "name": "PrefBar",
+      "filename": "PrefBar_v0.3.1.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/PrefBar_v0.3.1.elf",
+      "source": "https://github.com/X1NONs/PrefBar/releases",
+      "source_direct": "https://github.com/X1NONs/PrefBar/releases/download/v0.3.1/Prefbar_V0.3.1.elf",
+      "description": "On-screen performance overlay: FPS, CPU/GPU, temperatures, fan, memory",
+      "last_update": "2026-11-24",
+      "version": "v0.3.1",
+      "category": "Monitoring & Debugging",
+      "checksum": "b876836d4597e28e519ae6bc80df0eeceefde2e8648491c66d4983a779dff134",
+      "icon_key": "prefbar"
+    },
+    {
+      "id": "ps5-smbd",
+      "name": "ps5-smbd",
+      "filename": "ps5-smbd_v0.3.0.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-smbd_v0.3.0.elf",
+      "source": "https://github.com/Marice/ps5-smbd/releases",
+      "source_direct": "https://github.com/Marice/ps5-smbd/releases/download/v0.3.0/ps5-smbd.elf",
+      "description": "SMB (Windows file sharing) server for /data and /mnt; login ps5/ps5",
+      "last_update": "2026-10-31",
+      "version": "v0.3.0",
+      "category": "Networking & Servers",
+      "checksum": "577ae81e1e6214d74934b7de39a19bd515f30bf76cb0958233092b5d6dfa8dff",
+      "icon_key": "ps5-smbd"
+    },
+    {
+      "id": "ps5-homeassistant",
+      "name": "ps5-homeassistant",
+      "filename": "ps5-homeassistant_v0.3.0.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-homeassistant_v0.3.0.elf",
+      "source": "https://github.com/Marice/ps5-homeassistant/releases",
+      "source_direct": "https://github.com/Marice/ps5-homeassistant/releases/download/v0.3.0/ps5-homeassistant.elf",
+      "description": "Makes your PS5 a Home Assistant device over MQTT: sensors, notifications, controls",
+      "last_update": "2026-10-23",
+      "version": "v0.3.0",
+      "category": "Monitoring & Debugging",
+      "checksum": "4716f2e9f13bce2f914b1603ec37b175a6e2505c02201037c5f36bbbfbddb6c2",
+      "icon_key": "ps5-homeassistant"
     }
   ]
 }

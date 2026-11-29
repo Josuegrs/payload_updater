@@ -56,6 +56,7 @@ https://raw.githubusercontent.com/Josuegrs/payload_updater/main/payloads-extra.j
 - [knutwurst / ps5-patchdl](https://github.com/knutwurst/ps5-patchdl) - **PatchDL**
 - [itsPLK / ps5-pkg-manager](https://github.com/itsPLK/ps5-pkg-manager) - **PKG-Manager**
 - [ghost1372 / PlayTime](https://github.com/ghost1372/PlayTime) - **PlayTime**
+- [X1NONs / PrefBar](https://github.com/X1NONs/PrefBar) - **PrefBar**
 - [AmineWallah / ProsperoGallery](https://github.com/AmineWallah/ProsperoGallery) - **ProsperoGallery**
 - [notmaj0r / ProsperoMgr](https://github.com/notmaj0r/ProsperoMgr) - **ProsperoMgr**
 - [illusionyy / ps-patch-system](https://github.com/illusionyy/ps-patch-system) - **ps-patch-system**
@@ -67,10 +68,13 @@ https://raw.githubusercontent.com/Josuegrs/payload_updater/main/payloads-extra.j
 - [holdmysocks / ps5-tailscale](https://github.com/holdmysocks/ps5-tailscale) - **PS5 Tailscale**
 - [EchoStretch / ps5-app-dumper](https://github.com/EchoStretch/ps5-app-dumper) - **ps5-app-dumper**
 - [kerrdec97 / ps5-date-time-sync](https://github.com/kerrdec97/ps5-date-time-sync) - **ps5-date-time-sync**
+- [igorwojda / ps5-disk-space-analyzer](https://github.com/igorwojda/ps5-disk-space-analyzer) - **ps5-disk-space-analyzer**
 - [quer3q / ps5-dump-forge](https://github.com/quer3q/ps5-dump-forge) - **ps5-dump-forge**
 - [Marice / ps5-exporter](https://github.com/Marice/ps5-exporter) - **ps5-exporter**
+- [Marice / ps5-homeassistant](https://github.com/Marice/ps5-homeassistant) - **ps5-homeassistant**
 - [ps5-linux / ps5-linux-loader](https://github.com/ps5-linux/ps5-linux-loader) - **ps5-linux-loader**
 - [Marice / ps5-signal](https://github.com/Marice/ps5-signal) - **ps5-signal**
+- [Marice / ps5-smbd](https://github.com/Marice/ps5-smbd) - **ps5-smbd**
 - [owendswang / ps5-web-file-manager](https://github.com/owendswang/ps5-web-file-manager) - **ps5-web-file-manager**
 - [Pharaoh2k / ps5debug-NG](https://github.com/Pharaoh2k/ps5debug-NG) - **ps5debug-NG**
 - [tojala1998 / PS5Diag](https://github.com/tojala1998/PS5Diag) - **PS5Diag**
