@@ -1,6 +1,6 @@
 # PS5 Payload Catalog
 
-Public payload catalog for **PS5 Payload Manager**. It includes 57 projects, their download links, and their icons.
+Public payload catalog for **PS5 Payload Manager**. It tracks community PS5 projects and includes available download links and icons.
 
 ## Disclaimer
 
@@ -46,6 +46,7 @@ https://raw.githubusercontent.com/Josuegrs/payload_updater/main/payloads-extra.j
 - [ps5-payload-dev / klogsrv](https://github.com/ps5-payload-dev/klogsrv) - **klogsrv**
 - [quer3q / kraken-mount](https://github.com/quer3q/kraken-mount) - **Kraken Mount**
 - [EchoStretch / kstuff-lite](https://github.com/EchoStretch/kstuff-lite) - **kstuff-lite**
+- [EchoStretch / kstuff-ng](https://github.com/EchoStretch/kstuff-ng) - **kstuff-ng**
 - [itsPLK / PS5-Lapy-JB-Daemon](https://github.com/itsPLK/PS5-Lapy-JB-Daemon) - **Lapy-JB-Daemon**
 - [ZiZc3 / LiveShell](https://github.com/ZiZc3/LiveShell) - **LiveShell**
 - [drakmor / nanoDNS](https://github.com/drakmor/nanoDNS) - **nanoDNS**

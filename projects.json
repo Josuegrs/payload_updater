@@ -191,6 +191,16 @@
     "description": "Lite version of kstuff"
   },
   {
+    "id": "kstuff-ng",
+    "name": "kstuff-ng",
+    "base": "https://github.com/EchoStretch/kstuff-ng",
+    "repo": "EchoStretch/kstuff-ng",
+    "host": "github",
+    "asset_pattern": ".*\\.elf",
+    "category": "System & Jailbreak",
+    "description": "A next-generation kstuff payload for jailbroken PS5 consoles"
+  },
+  {
     "id": "ftpsrv-drakmor",
     "name": "ftpsrv-drakmor",
     "base": "https://github.com/drakmor/ftpsrv",
