@@ -533,6 +533,16 @@
     "description": "Diagnostics payload for PlayStation 5"
   },
   {
+    "id": "prefbar",
+    "name": "PrefBar",
+    "base": "https://github.com/X1NONs/PrefBar",
+    "repo": "X1NONs/PrefBar",
+    "host": "github",
+    "asset_pattern": "Prefbar_V.*\\.elf",
+    "category": "Monitoring & Debugging",
+    "description": "On-screen performance overlay: FPS, CPU/GPU, temperatures, fan, memory"
+  },
+  {
     "id": "blackwiresmb",
     "name": "Blackwire SMB",
     "base": "https://github.com/XXD3V3L0P3RXX/BlackwireSMB",
