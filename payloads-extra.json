@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payload Catalog",
-  "icons_url": "icons.json?v=5f5746c7f9b7819b",
+  "icons_url": "icons.json?v=58882a7e40f066b7",
   "payloads": [
     {
       "id": "fps-monitor-panel",
@@ -278,7 +278,8 @@
       "last_update": "2026-11-30",
       "category": "System & Jailbreak",
       "description": "Kstuff-NG payload for PS5 firmware 1.00 to 13.60 (pre-release / beta)",
-      "checksum": "44eccc2eb8e7869f5d89bb0092970ba1ef9aa0a66f7d31c46c68ba533b69a44c"
+      "checksum": "44eccc2eb8e7869f5d89bb0092970ba1ef9aa0a66f7d31c46c68ba533b69a44c",
+      "icon_key": "kstuff-ng"
     },
     {
       "id": "ftpsrv-drakmor",
@@ -865,16 +866,31 @@
     {
       "id": "disk-space-analyzer",
       "name": "Disk Space Analyzer",
-      "filename": "ps5-disk-space-analyzer_v1.3.1.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-disk-space-analyzer_v1.3.1.elf",
+      "filename": "ps5-disk-space-analyzer_v1.4.1.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-disk-space-analyzer_v1.4.1.elf",
       "source": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases",
-      "source_direct": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.3.1/disk-space-analyzer-v1.3.1.elf",
+      "source_direct": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.4.1/disk-space-analyzer-v1.4.1.elf",
       "description": "Storage usage by folder, game and file; delete, move, export report",
-      "last_update": "2026-11-29",
-      "version": "v1.3.1",
+      "last_update": "2026-11-30",
+      "version": "v1.4.1",
       "category": "Files & Saves",
-      "checksum": "7ba21d0a4c657166220b40313ef65bbd741c90e222eb2f8a246f8d05d68a9f7a",
+      "checksum": "7fbb22afb3063b0fc9ae70ff0faffecd09c7c58c182e92be0b5a6f9c359a6487",
       "icon_key": "disk-space-analyzer"
+    },
+    {
+      "id": "ps5-web-browser-fullscreen",
+      "name": "ps5-web-browser-fullscreen",
+      "filename": "ps5-web-browser-fullscreen_v0.1b.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-web-browser-fullscreen_v0.1b.elf",
+      "source": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases",
+      "source_direct": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases/download/v0.1b/web-browser-fullscreen-v0.1b.elf",
+      "asset_pattern": "fullscreen",
+      "description": "Make PS5 web browser opens in fullscreen mode",
+      "last_update": "2026-11-10",
+      "version": "v0.1b",
+      "category": "Utilities & Tools",
+      "checksum": "520977607a22ecdf51c8d8b75360486026e0bd8780ded8026c3456fac7997a97",
+      "icon_key": "ps5-web-browser-fullscreen"
     },
     {
       "id": "ps5-smbd",

@@ -76,6 +76,7 @@ https://raw.githubusercontent.com/Josuegrs/payload_updater/main/payloads-extra.j
 - [ps5-linux / ps5-linux-loader](https://github.com/ps5-linux/ps5-linux-loader) - **ps5-linux-loader**
 - [Marice / ps5-signal](https://github.com/Marice/ps5-signal) - **ps5-signal**
 - [Marice / ps5-smbd](https://github.com/Marice/ps5-smbd) - **ps5-smbd**
+- [owendswang / ps5-web-browser-fullscreen](https://github.com/owendswang/ps5-web-browser-fullscreen) - **ps5-web-browser-fullscreen**
 - [owendswang / ps5-web-file-manager](https://github.com/owendswang/ps5-web-file-manager) - **ps5-web-file-manager**
 - [Pharaoh2k / ps5debug-NG](https://github.com/Pharaoh2k/ps5debug-NG) - **ps5debug-NG**
 - [tojala1998 / PS5Diag](https://github.com/tojala1998/PS5Diag) - **PS5Diag**
