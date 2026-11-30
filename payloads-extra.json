@@ -268,6 +268,19 @@
       "icon_key": "kstuff-lite"
     },
     {
+      "id": "kstuff-ng",
+      "name": "kstuff-ng",
+      "filename": "kstuff.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf",
+      "source": "https://github.com/EchoStretch/kstuff-ng/releases",
+      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf",
+      "version": "v1.00",
+      "last_update": "2026-11-30",
+      "category": "System & Jailbreak",
+      "description": "A next-generation kstuff payload for jailbroken PS5 consoles",
+      "checksum": "bcd6374418c96c1c52cee0bc2d1940e45d997e4ecd4f81ef032db65ca9aa195c"
+    },
+    {
       "id": "ftpsrv-drakmor",
       "name": "ftpsrv-drakmor",
       "filename": "ftpsrv-ps5.elf",
@@ -838,15 +851,15 @@
     {
       "id": "disk-space-analyzer",
       "name": "Disk Space Analyzer",
-      "filename": "ps5-disk-space-analyzer_v1.0.1.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-disk-space-analyzer_v1.0.1.elf",
+      "filename": "ps5-disk-space-analyzer_v1.3.1.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-disk-space-analyzer_v1.3.1.elf",
       "source": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases",
-      "source_direct": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.0.1/disk-space-analyzer-v1.0.1.elf",
+      "source_direct": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.3.1/disk-space-analyzer-v1.3.1.elf",
       "description": "Storage usage by folder, game and file; delete, move, export report",
       "last_update": "2026-11-29",
-      "version": "v1.0.1",
+      "version": "v1.3.1",
       "category": "Files & Saves",
-      "checksum": "c83c85963b798f0a1a5d8774e732c02cabc1f5cb5855b285c08d585f290ac037",
+      "checksum": "7ba21d0a4c657166220b40313ef65bbd741c90e222eb2f8a246f8d05d68a9f7a",
       "icon_key": "disk-space-analyzer"
     },
     {
