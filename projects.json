@@ -196,9 +196,9 @@
     "base": "https://github.com/EchoStretch/kstuff-ng",
     "repo": "EchoStretch/kstuff-ng",
     "host": "github",
-    "asset_pattern": ".*\\.elf",
+    "asset_pattern": "kstuff\\.elf",
     "category": "System & Jailbreak",
-    "description": "A next-generation kstuff payload for jailbroken PS5 consoles"
+    "description": "Kstuff-NG payload for PS5 firmware 1.00 to 13.60"
   },
   {
     "id": "ftpsrv-drakmor",
