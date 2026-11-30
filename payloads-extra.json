@@ -739,6 +739,20 @@
       "checksum": "6223f0582937deab5a06ada24c1e3fb5f8261cdfb89708ddf0c16fb6869da084"
     },
     {
+      "id": "prefbar",
+      "name": "PrefBar",
+      "filename": "Prefbar_V0.3.1.elf",
+      "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.3.1/Prefbar_V0.3.1.elf",
+      "source": "https://github.com/X1NONs/PrefBar/releases",
+      "source_direct": "https://github.com/X1NONs/PrefBar/releases/download/v0.3.1/Prefbar_V0.3.1.elf",
+      "version": "v0.3.1",
+      "last_update": "2026-11-24",
+      "category": "Monitoring & Debugging",
+      "description": "On-screen performance overlay: FPS, CPU/GPU, temperatures, fan, memory",
+      "checksum": "b876836d4597e28e519ae6bc80df0eeceefde2e8648491c66d4983a779dff134",
+      "icon_key": "prefbar"
+    },
+    {
       "id": "blackwiresmb",
       "name": "Blackwire SMB",
       "filename": "Blackwire.elf",
@@ -861,20 +875,6 @@
       "category": "Files & Saves",
       "checksum": "7ba21d0a4c657166220b40313ef65bbd741c90e222eb2f8a246f8d05d68a9f7a",
       "icon_key": "disk-space-analyzer"
-    },
-    {
-      "id": "prefbar",
-      "name": "PrefBar",
-      "filename": "PrefBar_v0.3.1.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/PrefBar_v0.3.1.elf",
-      "source": "https://github.com/X1NONs/PrefBar/releases",
-      "source_direct": "https://github.com/X1NONs/PrefBar/releases/download/v0.3.1/Prefbar_V0.3.1.elf",
-      "description": "On-screen performance overlay: FPS, CPU/GPU, temperatures, fan, memory",
-      "last_update": "2026-11-24",
-      "version": "v0.3.1",
-      "category": "Monitoring & Debugging",
-      "checksum": "b876836d4597e28e519ae6bc80df0eeceefde2e8648491c66d4983a779dff134",
-      "icon_key": "prefbar"
     },
     {
       "id": "ps5-smbd",
