@@ -550,15 +550,15 @@
     {
       "id": "ps5-tailscale",
       "name": "PS5 Tailscale",
-      "filename": "tailscale-0.7.5.elf",
-      "url": "https://github.com/holdmysocks/ps5-tailscale/releases/download/v0.7.5/tailscale-0.7.5.elf",
+      "filename": "tailscale-0.7.6.elf",
+      "url": "https://github.com/holdmysocks/ps5-tailscale/releases/download/v0.7.6/tailscale-0.7.6.elf",
       "source": "https://github.com/holdmysocks/ps5-tailscale/releases",
-      "source_direct": "https://github.com/holdmysocks/ps5-tailscale/releases/download/v0.7.5/tailscale-0.7.5.elf",
-      "version": "v0.7.5",
-      "last_update": "2026-11-19",
+      "source_direct": "https://github.com/holdmysocks/ps5-tailscale/releases/download/v0.7.6/tailscale-0.7.6.elf",
+      "version": "v0.7.6",
+      "last_update": "2026-12-02",
       "category": "Utilities & Tools",
       "description": "Remote access to console services through Tailscale.",
-      "checksum": "4a3ee8758115d16875eecc8b89443746097f55362e9fef2fae9c6392814efb5e",
+      "checksum": "00bfee616f4969ed8dbbb456c43111a3ceac4929148da42130498dbe3de1f66a",
       "icon_key": "ps5-tailscale"
     },
     {
