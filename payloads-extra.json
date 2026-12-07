@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payload Catalog",
-  "icons_url": "icons.json?v=afc41217e490c0e5",
+  "icons_url": "icons.json?v=645ce78484fe3bf5",
   "payloads": [
     {
       "id": "fps-monitor-panel",
@@ -200,15 +200,15 @@
     {
       "id": "webkit-autoloader-installer",
       "name": "WebKit-Autoloader-Installer",
-      "filename": "webkit-autoloader-installer_v0.8.4.elf",
-      "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.8.4/webkit-autoloader-installer_v0.8.4.elf",
+      "filename": "webkit-autoloader-installer_v0.9.0.elf",
+      "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.0/webkit-autoloader-installer_v0.9.0.elf",
       "source": "https://github.com/itsPLK/ps5-webkit-autoloader/releases",
-      "source_direct": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.8.4/webkit-autoloader-installer_v0.8.4.elf",
-      "version": "v0.8.4",
-      "last_update": "2026-11-23",
+      "source_direct": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.0/webkit-autoloader-installer_v0.9.0.elf",
+      "version": "v0.9.0",
+      "last_update": "2026-12-07",
       "category": "Loaders",
       "description": "Installs WebKit Autoloader on homescreen (FW 7.00-13.60)",
-      "checksum": "6224b1d4e221b3dcae1f198883ee998f16c824e518112e64189c5d1d376ed8d6",
+      "checksum": "64a06c787918d2eb8822545e98a8a187dee3e3a21d5e2485c30512719300fdbe",
       "icon_key": "webkit-autoloader-installer"
     },
     {
@@ -862,6 +862,20 @@
       "description": "A PS5 game workspace with native FPKG mounting, USB installation, live diagnostics and a multilingual web interface",
       "checksum": "50f074700fc4f427ae87fb2cb986ad07d633ef01799077953817a6ffded7f91d",
       "icon_key": "titan-core"
+    },
+    {
+      "id": "pswloader",
+      "name": "PSWloader",
+      "filename": "PSWloader_v1.3.31.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/PSWloader_v1.3.31.elf",
+      "source": "https://github.com/mr-Native/PSWloader/releases",
+      "source_direct": "https://github.com/mr-Native/PSWloader/releases/download/v1.3.31/PSWloader.elf",
+      "description": "Boots a custom UEFI to run Windows 11 natively on PS5",
+      "last_update": "2026-12-07",
+      "version": "v1.3.31",
+      "category": "Loaders",
+      "checksum": "60490f9822c626b1446deb38777fa032e4654d30b7043c27a87bdf2bc5b3636f",
+      "icon_key": "pswloader"
     },
     {
       "id": "disk-space-analyzer",
