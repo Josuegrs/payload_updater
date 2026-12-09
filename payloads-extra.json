@@ -466,15 +466,15 @@
     {
       "id": "ps5-dump-forge",
       "name": "ps5-dump-forge",
-      "filename": "ps5-dump-forge-0.6.2-ps5.elf",
-      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.2/ps5-dump-forge-0.6.2-ps5.elf",
+      "filename": "ps5-dump-forge-0.6.3-ps5.elf",
+      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.3/ps5-dump-forge-0.6.3-ps5.elf",
       "source": "https://github.com/quer3q/ps5-dump-forge/releases",
-      "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.2/ps5-dump-forge-0.6.2-ps5.elf",
-      "version": "v0.6.2",
-      "last_update": "2026-12-05",
+      "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.3/ps5-dump-forge-0.6.3-ps5.elf",
+      "version": "v0.6.3",
+      "last_update": "2026-12-09",
       "category": "Utilities & Tools",
       "description": "ps5-dump-forge",
-      "checksum": "8923c555485134a77d1c860e998a279432a41d7ed39d29dcd0bd2f79caa152ec",
+      "checksum": "c7791e158642e8be979f7892ccba1f2a8163b4e0490e8a6ccf261eabb4eb138b",
       "icon_key": "ps5-dump-forge"
     },
     {
