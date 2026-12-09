@@ -74,15 +74,15 @@
     {
       "id": "ps5-web-file-manager",
       "name": "ps5-web-file-manager",
-      "filename": "web-file-mgr-v1.15b.elf",
-      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.15b/web-file-mgr-v1.15b.elf",
+      "filename": "web-file-mgr-v1.16.elf",
+      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.16/web-file-mgr-v1.16.elf",
       "source": "https://github.com/owendswang/ps5-web-file-manager/releases",
-      "source_direct": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.15b/web-file-mgr-v1.15b.elf",
-      "version": "v1.15b",
-      "last_update": "2026-12-07",
+      "source_direct": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.16/web-file-mgr-v1.16.elf",
+      "version": "v1.16",
+      "last_update": "2026-12-09",
       "category": "Utilities & Tools",
       "description": "A file manager for PS5 with a web UI",
-      "checksum": "3acdc0dd415ba6929fdca84d8c6698d92c72111847aae3f27c5a698d0235d8b5",
+      "checksum": "ffbcb33767ff746a6a756b2b2835b27b08e58678b054cab6f46fcb0769f15471",
       "icon_key": "ps5-web-file-manager"
     },
     {
