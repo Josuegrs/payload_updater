@@ -60,15 +60,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.24.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.24/ps5upload-13.1.24.elf",
+      "filename": "ps5upload-13.1.25.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.25/ps5upload-13.1.25.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.24/ps5upload-13.1.24.elf",
-      "version": "v13.1.24",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.25/ps5upload-13.1.25.elf",
+      "version": "v13.1.25",
       "last_update": "2026-12-10",
       "category": "Networking & Servers",
-      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
-      "checksum": "e9a936986d17b3aa0a6d016883b262c08f223550889d1d926ae31a4f19a34471",
+      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app) (pre-release / beta)",
+      "checksum": "86ce846aa42225218dd7097ce33c893edf0ec49ec4311a98ea3a6ff470e6a0e5",
       "icon_key": "ps5upload"
     },
     {
