@@ -67,8 +67,8 @@
       "version": "v13.1.24",
       "last_update": "2026-12-10",
       "category": "Networking & Servers",
-      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app) (pre-release / beta)",
-      "checksum": "4676a1d6d379c378d66117fe546ff2809e000e99a2c9099074fd3c5d416dbc5f",
+      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
+      "checksum": "e9a936986d17b3aa0a6d016883b262c08f223550889d1d926ae31a4f19a34471",
       "icon_key": "ps5upload"
     },
     {
