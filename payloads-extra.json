@@ -33,15 +33,15 @@
     {
       "id": "alembic",
       "name": "Alembic",
-      "filename": "alembic-v0.8.3.elf",
-      "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.3/alembic-v0.8.3.elf",
+      "filename": "alembic-v0.8.4.elf",
+      "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.4/alembic-v0.8.4.elf",
       "source": "https://github.com/fthdgn-gh/Alembic/releases",
-      "source_direct": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.3/alembic-v0.8.3.elf",
-      "version": "v0.8.3",
+      "source_direct": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.4/alembic-v0.8.4.elf",
+      "version": "v0.8.4",
       "last_update": "2026-12-10",
       "category": "Utilities & Tools",
       "description": "A PS5 payload and web interface for converting game packages, dumps, and filesystem images",
-      "checksum": "532a68eb1c842a65058bed84ecc9a130cd02e1d5317110d1d382c9f0d1a3c65c",
+      "checksum": "9c3b797ad7e8a0f29fe6d48148601f2b7e5b23f0b2fac404750d607eeacf7b22",
       "icon_key": "alembic"
     },
     {
