@@ -67,8 +67,8 @@
       "version": "v13.1.25",
       "last_update": "2026-12-10",
       "category": "Networking & Servers",
-      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app) (pre-release / beta)",
-      "checksum": "86ce846aa42225218dd7097ce33c893edf0ec49ec4311a98ea3a6ff470e6a0e5",
+      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
+      "checksum": "61a89b9a8a93bf949062a31f5335499f92cd8343807b190db3177a2dad022a53",
       "icon_key": "ps5upload"
     },
     {
@@ -145,14 +145,14 @@
       "id": "onionhen",
       "name": "onionHEN",
       "filename": "OnionHEN.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta4/OnionHEN.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta5/OnionHEN.elf",
       "source": "https://github.com/aydencharles/onionHEN/releases",
-      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta4/OnionHEN.elf",
-      "version": "v1.0.0-beta4",
-      "last_update": "2026-12-09",
+      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta5/OnionHEN.elf",
+      "version": "v1.0.0-beta5",
+      "last_update": "2026-12-10",
       "category": "System & Jailbreak",
       "description": "A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN",
-      "checksum": "3bc848afabb262ad35220dbe482bd5de16fbbf04c13369c1c5bfe1f3dffa68f0",
+      "checksum": "ee7335fc41cffdcd7702f0db141aaaba7c51fab96a1e485f6ec4f063e8bfa051",
       "icon_key": "onionhen"
     },
     {
