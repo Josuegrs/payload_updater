@@ -508,15 +508,15 @@
     {
       "id": "hearbridge-ps5",
       "name": "HearBridge-PS5",
-      "filename": "HearBridge-1.4.5.elf",
-      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.5/HearBridge-1.4.5.elf",
+      "filename": "HearBridge-1.4.6.elf",
+      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.6/HearBridge-1.4.6.elf",
       "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases",
-      "source_direct": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.5/HearBridge-1.4.5.elf",
-      "version": "v1.4.5",
+      "source_direct": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.6/HearBridge-1.4.6.elf",
+      "version": "v1.4.6",
       "last_update": "2026-12-11",
       "category": "Utilities & Tools",
       "description": "HearBridge-PS5 (pre-release / beta)",
-      "checksum": "b27618d078207db57d6187261184453da0228079158db1081e97ee1404e01fb6",
+      "checksum": "8b10ac0826037d8f68ec4fca3cb7fdaec63a5c4689bf2897dbc6185b50007e16",
       "icon_key": "hearbridge-ps5"
     },
     {
