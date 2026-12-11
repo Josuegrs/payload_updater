@@ -145,14 +145,14 @@
       "id": "onionhen",
       "name": "onionHEN",
       "filename": "OnionHEN.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta1/OnionHEN.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta6/OnionHEN.elf",
       "source": "https://github.com/aydencharles/onionHEN/releases",
-      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta1/OnionHEN.elf",
-      "version": "v1.0.0-beta1",
+      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta6/OnionHEN.elf",
+      "version": "v1.0.0-beta6",
       "last_update": "2026-12-11",
       "category": "System & Jailbreak",
       "description": "A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN",
-      "checksum": "4c834d121a7f9d44c8a46b7347fd572b7aa9583ecf4347b58a70ff65479d24b1",
+      "checksum": "59df71ea09c878cd881c64ab727c57894ae02f50ca1dab1652df52c8dde0c4b8",
       "icon_key": "onionhen"
     },
     {
