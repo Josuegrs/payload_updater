@@ -812,15 +812,15 @@
     {
       "id": "ps5-patchdl",
       "name": "PatchDL",
-      "filename": "patchdl_0.3.15.elf",
-      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.15/patchdl_0.3.15.elf",
+      "filename": "patchdl_0.3.16.elf",
+      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.16/patchdl_0.3.16.elf",
       "source": "https://github.com/knutwurst/ps5-patchdl/releases",
-      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.15/patchdl_0.3.15.elf",
-      "version": "v0.3.15",
-      "last_update": "2026-12-10",
+      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.16/patchdl_0.3.16.elf",
+      "version": "v0.3.16",
+      "last_update": "2026-12-12",
       "category": "Utilities & Tools",
       "description": "Downloads and installs official updates for PS5 and PS4 games through a web interface",
-      "checksum": "c992687dab04802df887213a745aa52035e62f31fa78f99b1b0dda1ac141c8ed"
+      "checksum": "2a8396ee08da771d6dca41a26d4a2242e12737ac2d37844b2f9ba9728b59bd40"
     },
     {
       "id": "drivehop",
