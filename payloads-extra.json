@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payload Catalog",
-  "icons_url": "icons.json?v=7a83f11d29dd5559",
+  "icons_url": "icons.json?v=645ce78484fe3bf5",
   "payloads": [
     {
       "id": "fps-monitor-panel",
@@ -481,14 +481,14 @@
       "id": "kraken-mount",
       "name": "Kraken Mount",
       "filename": "kraken-mount.elf",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.5/kraken-mount.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.5.0/kraken-mount.elf",
       "source": "https://github.com/quer3q/kraken-mount/releases",
-      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.5/kraken-mount.elf",
-      "version": "v0.4.5",
-      "last_update": "2026-12-10",
+      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.5.0/kraken-mount.elf",
+      "version": "v0.5.0",
+      "last_update": "2026-12-13",
       "category": "Utilities & Tools",
       "description": "A PS5 game mounter for debug PKG files and plain, zstd, or LZ4 game folders",
-      "checksum": "aa60afbca183c9f3636a5a381e570af0feab6bb6d371f9acddd1220e8640460f",
+      "checksum": "bc01e55c2f4dc7c65a3a2f4a1abadce2fb2695db836348766af551e2d1409482",
       "icon_key": "kraken-mount"
     },
     {
@@ -862,6 +862,77 @@
       "description": "A PS5 game workspace with native FPKG mounting, USB installation, live diagnostics and a multilingual web interface",
       "checksum": "50f074700fc4f427ae87fb2cb986ad07d633ef01799077953817a6ffded7f91d",
       "icon_key": "titan-core"
+    },
+    {
+      "id": "pswloader",
+      "name": "PSWloader",
+      "filename": "PSWloader_v1.3.31.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/PSWloader_v1.3.31.elf",
+      "source": "https://github.com/mr-Native/PSWloader/releases",
+      "source_direct": "https://github.com/mr-Native/PSWloader/releases/download/v1.3.31/PSWloader.elf",
+      "description": "Boots a custom UEFI to run Windows 11 natively on PS5",
+      "last_update": "2026-12-07",
+      "version": "v1.3.31",
+      "category": "Loaders",
+      "checksum": "60490f9822c626b1446deb38777fa032e4654d30b7043c27a87bdf2bc5b3636f",
+      "icon_key": "pswloader"
+    },
+    {
+      "id": "disk-space-analyzer",
+      "name": "Disk Space Analyzer",
+      "filename": "ps5-disk-space-analyzer_v1.6.2.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-disk-space-analyzer_v1.6.2.elf",
+      "source": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases",
+      "source_direct": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.6.2/disk-space-analyzer-v1.6.2.elf",
+      "description": "Storage usage by folder, game and file; delete, move, export report",
+      "last_update": "2026-12-04",
+      "version": "v1.6.2",
+      "category": "Files & Saves",
+      "checksum": "06d94faabf2bebde1b6fd4733ecdb2cdca488717228a92a9b70f09acd6a906fc",
+      "icon_key": "disk-space-analyzer"
+    },
+    {
+      "id": "ps5-web-browser-fullscreen",
+      "name": "ps5-web-browser-fullscreen",
+      "filename": "ps5-web-browser-fullscreen_v0.1b.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-web-browser-fullscreen_v0.1b.elf",
+      "source": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases",
+      "source_direct": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases/download/v0.1b/web-browser-fullscreen-v0.1b.elf",
+      "asset_pattern": "fullscreen",
+      "description": "Make PS5 web browser opens in fullscreen mode",
+      "last_update": "2026-11-10",
+      "version": "v0.1b",
+      "category": "Utilities & Tools",
+      "checksum": "520977607a22ecdf51c8d8b75360486026e0bd8780ded8026c3456fac7997a97",
+      "icon_key": "ps5-web-browser-fullscreen"
+    },
+    {
+      "id": "ps5-smbd",
+      "name": "ps5-smbd",
+      "filename": "ps5-smbd_v0.3.0.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-smbd_v0.3.0.elf",
+      "source": "https://github.com/Marice/ps5-smbd/releases",
+      "source_direct": "https://github.com/Marice/ps5-smbd/releases/download/v0.3.0/ps5-smbd.elf",
+      "description": "SMB (Windows file sharing) server for /data and /mnt; login ps5/ps5",
+      "last_update": "2026-10-31",
+      "version": "v0.3.0",
+      "category": "Networking & Servers",
+      "checksum": "577ae81e1e6214d74934b7de39a19bd515f30bf76cb0958233092b5d6dfa8dff",
+      "icon_key": "ps5-smbd"
+    },
+    {
+      "id": "ps5-homeassistant",
+      "name": "ps5-homeassistant",
+      "filename": "ps5-homeassistant_v0.3.0.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-homeassistant_v0.3.0.elf",
+      "source": "https://github.com/Marice/ps5-homeassistant/releases",
+      "source_direct": "https://github.com/Marice/ps5-homeassistant/releases/download/v0.3.0/ps5-homeassistant.elf",
+      "description": "Makes your PS5 a Home Assistant device over MQTT: sensors, notifications, controls",
+      "last_update": "2026-10-23",
+      "version": "v0.3.0",
+      "category": "Monitoring & Debugging",
+      "checksum": "4716f2e9f13bce2f914b1603ec37b175a6e2505c02201037c5f36bbbfbddb6c2",
+      "icon_key": "ps5-homeassistant"
     }
   ]
 }
