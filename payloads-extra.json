@@ -798,15 +798,15 @@
     {
       "id": "welcomehubactivator",
       "name": "WelcomeHubActivator",
-      "filename": "WelcomeHubActivator-v1.2.0.elf",
-      "url": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.2.0/WelcomeHubActivator-v1.2.0.elf",
+      "filename": "WelcomeHubActivator-v1.3.0.elf",
+      "url": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.3.0/WelcomeHubActivator-v1.3.0.elf",
       "source": "https://github.com/ghost1372/WelcomeHubActivator/releases",
-      "source_direct": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.2.0/WelcomeHubActivator-v1.2.0.elf",
-      "version": "v1.2.0",
-      "last_update": "2026-10-23",
+      "source_direct": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.3.0/WelcomeHubActivator-v1.3.0.elf",
+      "version": "v1.3.0",
+      "last_update": "2026-12-23",
       "category": "Utilities & Tools",
       "description": "A PS5 ELF payload that enables the Welcome Hub.",
-      "checksum": "f989cc412ef782a01f394fe80cf8fc237970884ba90ce4fe4baac165c0b5a2a6",
+      "checksum": "fbceae7042add89f3432dccf1a715fd03dd0cda89fd9c7fb838b8cb6b6d62107",
       "icon_key": "welcomehubactivator"
     },
     {
