@@ -228,15 +228,15 @@
     {
       "id": "zftpd",
       "name": "zftpd",
-      "filename": "zftpd-ps5-v1.7.1.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.7.1/zftpd-ps5-v1.7.1.elf",
+      "filename": "zftpd-ps5-v1.7.2.elf",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps5-v1.7.2.elf",
       "source": "https://github.com/seregonwar/zftpd/releases",
-      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.7.1/zftpd-ps5-v1.7.1.elf",
-      "version": "v1.7.1",
-      "last_update": "2026-11-27",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps5-v1.7.2.elf",
+      "version": "1.7.2",
+      "last_update": "2026-12-24",
       "category": "Networking & Servers",
       "description": "Zero-copy FTP/HTTP Server",
-      "checksum": "5a7cf2ff5d73418ea0109468fa7d77fc99356eaa338d58c35198affe60b96ea1",
+      "checksum": "5a7d51e6a0d4b825321db577787762c4f8835e84d4ee5c2931566356f77de39b",
       "icon_key": "zftpd"
     },
     {
@@ -742,15 +742,15 @@
     {
       "id": "prefbar",
       "name": "PrefBar",
-      "filename": "Prefbar_V0.4.0.elf",
-      "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.0/Prefbar_V0.4.0.elf",
+      "filename": "Prefbar_V0.4.1.elf",
+      "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.1/Prefbar_V0.4.1.elf",
       "source": "https://github.com/X1NONs/PrefBar/releases",
-      "source_direct": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.0/Prefbar_V0.4.0.elf",
-      "version": "v0.4.0",
-      "last_update": "2026-12-16",
+      "source_direct": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.1/Prefbar_V0.4.1.elf",
+      "version": "v0.4.1",
+      "last_update": "2026-12-24",
       "category": "Monitoring & Debugging",
       "description": "On-screen performance overlay: FPS, CPU/GPU, temperatures, fan, memory",
-      "checksum": "908113b94f2411b258e691b66094ab8e5678021f998f459a5f24498285a4efd4",
+      "checksum": "a6e53f7d6143bb22941ef72d3e808058bf42e5e9f10b48f4f6d78526f9fa4fcf",
       "icon_key": "prefbar"
     },
     {
