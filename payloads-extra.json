@@ -235,7 +235,7 @@
       "version": "v1.9.0-beta",
       "last_update": "2026-12-26",
       "category": "Networking & Servers",
-      "description": "Zero-copy FTP/HTTP Server (pre-release / beta)",
+      "description": "Zero-copy FTP/HTTP Server",
       "checksum": "66ef0c05698533e80e0bff4e747d616c55ae6495d5324361431f9a9b27e570d9",
       "icon_key": "zftpd"
     },
