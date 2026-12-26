@@ -228,15 +228,15 @@
     {
       "id": "zftpd",
       "name": "zftpd",
-      "filename": "zftpd-ps5-v1.8.0.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps5-v1.8.0.elf",
+      "filename": "zftpd-ps5-v1.8.1.elf",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.1/zftpd-ps5-v1.8.1.elf",
       "source": "https://github.com/seregonwar/zftpd/releases",
-      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps5-v1.8.0.elf",
-      "version": "v1.8.0",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.8.1/zftpd-ps5-v1.8.1.elf",
+      "version": "v1.8.1",
       "last_update": "2026-12-26",
       "category": "Networking & Servers",
       "description": "Zero-copy FTP/HTTP Server",
-      "checksum": "797c5a62140e56abb2fd2ed8062a101d58cc3d4da4785eb8617093762eefdeac",
+      "checksum": "9765b248051c3a4a73f895cf651f8e71032b9ed1514ba3b1415e4b8b9b2d6418",
       "icon_key": "zftpd"
     },
     {
@@ -742,15 +742,15 @@
     {
       "id": "prefbar",
       "name": "PrefBar",
-      "filename": "Prefbar_V0.4.1.elf",
-      "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.1/Prefbar_V0.4.1.elf",
+      "filename": "Prefbar_V0.4.2.elf",
+      "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.2/Prefbar_V0.4.2.elf",
       "source": "https://github.com/X1NONs/PrefBar/releases",
-      "source_direct": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.1/Prefbar_V0.4.1.elf",
-      "version": "v0.4.1",
-      "last_update": "2026-12-24",
+      "source_direct": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.2/Prefbar_V0.4.2.elf",
+      "version": "v0.4.2",
+      "last_update": "2026-12-26",
       "category": "Monitoring & Debugging",
       "description": "On-screen performance overlay: FPS, CPU/GPU, temperatures, fan, memory",
-      "checksum": "a6e53f7d6143bb22941ef72d3e808058bf42e5e9f10b48f4f6d78526f9fa4fcf",
+      "checksum": "14e47720dd657506027e1fc629c6e49107d18dfb5f28d94ee1238106ae6e8b53",
       "icon_key": "prefbar"
     },
     {
