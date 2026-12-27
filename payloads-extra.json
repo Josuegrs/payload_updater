@@ -33,15 +33,15 @@
     {
       "id": "alembic",
       "name": "Alembic",
-      "filename": "alembic-v0.8.5.elf",
-      "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.5/alembic-v0.8.5.elf",
+      "filename": "alembic-v0.8.6.elf",
+      "url": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.6/alembic-v0.8.6.elf",
       "source": "https://github.com/fthdgn-gh/Alembic/releases",
-      "source_direct": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.5/alembic-v0.8.5.elf",
-      "version": "v0.8.5",
-      "last_update": "2026-12-17",
+      "source_direct": "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.6/alembic-v0.8.6.elf",
+      "version": "v0.8.6",
+      "last_update": "2026-12-27",
       "category": "Utilities & Tools",
       "description": "A PS5 payload and web interface for converting game packages, dumps, and filesystem images",
-      "checksum": "b9264a51a2ed583a9446cdabb1d67d7a6e40f85cdfd369cc2017510d7cca6fbe",
+      "checksum": "48844773b1356ed2f923cc5f36f056ac812b0b19761a166706ad1ce68f5d5668",
       "icon_key": "alembic"
     },
     {
@@ -466,15 +466,15 @@
     {
       "id": "ps5-dump-forge",
       "name": "ps5-dump-forge",
-      "filename": "ps5-dump-forge-0.7.2-ps5.elf",
-      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.2/ps5-dump-forge-0.7.2-ps5.elf",
+      "filename": "ps5-dump-forge-0.7.3-ps5.elf",
+      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.3/ps5-dump-forge-0.7.3-ps5.elf",
       "source": "https://github.com/quer3q/ps5-dump-forge/releases",
-      "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.2/ps5-dump-forge-0.7.2-ps5.elf",
-      "version": "v0.7.2",
-      "last_update": "2026-12-23",
+      "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.3/ps5-dump-forge-0.7.3-ps5.elf",
+      "version": "v0.7.3",
+      "last_update": "2026-12-27",
       "category": "Utilities & Tools",
       "description": "ps5-dump-forge",
-      "checksum": "43a309b0bd4494b31333f827d0f9442b49ad756e2beb5dede4d25400394bff14",
+      "checksum": "a68ceb3d5f9774c907e95bea5aff601c6c438669f9ebcdf4a7f7ddb1c1e914c8",
       "icon_key": "ps5-dump-forge"
     },
     {
