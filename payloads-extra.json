@@ -228,15 +228,15 @@
     {
       "id": "zftpd",
       "name": "zftpd",
-      "filename": "zftpd-ps5-v1.9.0-beta.4.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.4/zftpd-ps5-v1.9.0-beta.4.elf",
+      "filename": "zftpd-ps5-v1.9.0-beta.5.elf",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.5/zftpd-ps5-v1.9.0-beta.5.elf",
       "source": "https://github.com/seregonwar/zftpd/releases",
-      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.4/zftpd-ps5-v1.9.0-beta.4.elf",
-      "version": "v1.9.0-beta.4",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.5/zftpd-ps5-v1.9.0-beta.5.elf",
+      "version": "v1.9.0-beta.5",
       "last_update": "2026-12-28",
       "category": "Networking & Servers",
       "description": "Zero-copy FTP/HTTP Server (pre-release / beta)",
-      "checksum": "0ec76fe1c4795cc856d5f5bec41e33d65d98ee90d8e8dcdb890f17354db1b53b",
+      "checksum": "f2569bfc6635b5a3ba64509f715a298ed842245deff1d299fbdb43bc5116ea47",
       "icon_key": "zftpd"
     },
     {
