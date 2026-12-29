@@ -89,14 +89,14 @@
       "id": "garlic-savemgr",
       "name": "garlic-savemgr",
       "filename": "garlic-savemgr.elf",
-      "url": "https://git.etawen.dev/earthonion/garlic-savemgr/releases/download/v2.0/garlic-savemgr.elf",
-      "source": "https://git.etawen.dev/earthonion/garlic-savemgr/releases",
-      "source_direct": "https://git.etawen.dev/earthonion/garlic-savemgr/releases/download/v2.0/garlic-savemgr.elf",
-      "version": "v2.0",
-      "last_update": "2026-11-20",
+      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.12/garlic-savemgr.elf",
+      "source": "https://github.com/earthonion/garlic-savemgr/releases",
+      "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.12/garlic-savemgr.elf",
+      "version": "v2.0.12",
+      "last_update": "2026-12-28",
       "category": "Utilities & Tools",
       "description": "PS5 save decrypt/encrypt/browse with embedded web UI.",
-      "checksum": "805902a1ef3d54854850518b11602e0ab973192e0338fc30b28a3a9e4aae5be6",
+      "checksum": "5a85e5a2fa78b0bc8663d9c228fdd8274d6b49220b21c8439c1e124c2e4ac3cc",
       "icon_key": "garlic-savemgr"
     },
     {
@@ -864,6 +864,20 @@
       "icon_key": "titan-core"
     },
     {
+      "id": "ps5-download-manager",
+      "name": "PS5 Download Manager",
+      "filename": "PS5-Download-Manager.elf",
+      "url": "https://github.com/jpemendonca/PS5-Download-Manager/releases/download/v2.2.0/PS5-Download-Manager.elf",
+      "source": "https://github.com/jpemendonca/PS5-Download-Manager/releases",
+      "source_direct": "https://github.com/jpemendonca/PS5-Download-Manager/releases/download/v2.2.0/PS5-Download-Manager.elf",
+      "version": "v2.2.0",
+      "last_update": "2026-12-27",
+      "category": "Utilities & Tools",
+      "description": "Download manager for PS5 with HTTP and BitTorrent support, PKG installation, and archive extraction",
+      "checksum": "4dcbf2bd09dd98bd311257a4a489e5321e7b830b784912cd3fba7cd9bc5d25ff",
+      "icon_key": "ps5-download-manager"
+    },
+    {
       "id": "pswloader",
       "name": "PSWloader",
       "filename": "PSWloader_v1.4.22.elf",
@@ -933,19 +947,6 @@
       "category": "Monitoring & Debugging",
       "checksum": "4716f2e9f13bce2f914b1603ec37b175a6e2505c02201037c5f36bbbfbddb6c2",
       "icon_key": "ps5-homeassistant"
-    },
-    {
-      "id": "ps5-download-manager",
-      "name": "PS5 Download Manager",
-      "filename": "PS5-Download-Manager.elf",
-      "url": "https://github.com/jpemendonca/PS5-Download-Manager/releases/download/v2.2.0/PS5-Download-Manager.elf",
-      "source": "https://github.com/jpemendonca/PS5-Download-Manager/releases",
-      "source_direct": "https://github.com/jpemendonca/PS5-Download-Manager/releases/download/v2.2.0/PS5-Download-Manager.elf",
-      "version": "v2.2.0",
-      "last_update": "2026-12-27",
-      "category": "Utilities & Tools",
-      "description": "Download manager for PS5 with HTTP and BitTorrent support, PKG installation, and archive extraction",
-      "icon_key": "ps5-download-manager"
     }
   ]
 }
