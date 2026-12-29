@@ -200,15 +200,15 @@
     {
       "id": "webkit-autoloader-installer",
       "name": "WebKit-Autoloader-Installer",
-      "filename": "webkit-autoloader-installer_v0.9.1-pre-8736bec.elf",
-      "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.1-pre-8736bec/webkit-autoloader-installer_v0.9.1-pre-8736bec.elf",
+      "filename": "webkit-autoloader-installer_v0.9.1.elf",
+      "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.1/webkit-autoloader-installer_v0.9.1.elf",
       "source": "https://github.com/itsPLK/ps5-webkit-autoloader/releases",
-      "source_direct": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.1-pre-8736bec/webkit-autoloader-installer_v0.9.1-pre-8736bec.elf",
-      "version": "v0.9.1-pre-8736bec",
-      "last_update": "2026-12-10",
+      "source_direct": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.1/webkit-autoloader-installer_v0.9.1.elf",
+      "version": "v0.9.1",
+      "last_update": "2026-12-29",
       "category": "Loaders",
-      "description": "Installs WebKit Autoloader on homescreen (FW 7.00-13.60) (pre-release / beta)",
-      "checksum": "dc918bc9b14ea11aa04533216d40f81f710b4714aee0bf0fec5540059fbec378",
+      "description": "Installs WebKit Autoloader on homescreen (FW 7.00-13.60)",
+      "checksum": "ef36d77f5bc83fca3a580326c6cef74820b96321578d7d344ec246f858271904",
       "icon_key": "webkit-autoloader-installer"
     },
     {
