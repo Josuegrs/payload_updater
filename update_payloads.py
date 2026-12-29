@@ -80,10 +80,23 @@ def build(fetch=get_json, hash_asset=asset_hash, continue_on_error=False):
                 page += 1
             if not releases:
                 raise ValueError('No releases: ' + base)
-            release = max(releases, key=lambda r: r['published_at'])
-            assets = [a for a in release['assets'] if re.fullmatch(project['asset_pattern'], a['name'])]
-            if len(assets) != 1:
-                raise ValueError(f'{base}: expected one matching asset in {release["tag_name"]}; review projects.json')
+            releases.sort(key=lambda r: r['published_at'], reverse=True)
+            newest_release = releases[0]
+            release = None
+            assets = []
+            for candidate in releases:
+                matching = [a for a in candidate.get('assets', [])
+                            if re.fullmatch(project['asset_pattern'], a['name'])]
+                if not matching:
+                    continue
+                if len(matching) != 1:
+                    raise ValueError(f'{base}: expected one matching asset in {candidate["tag_name"]}; review projects.json')
+                release, assets = candidate, matching
+                break
+            if release is None:
+                raise ValueError(f'{base}: no release has an asset matching {project["asset_pattern"]}; review projects.json')
+            if release is not newest_release:
+                print(f'INFO: {project["name"]}: latest release {newest_release["tag_name"]} has no matching standalone asset; using {release["tag_name"]}')
             asset = assets[0]
             items.append(dict(id=project['id'], name=project['name'], filename=asset['name'],
                 url=asset['browser_download_url'], source=base + '/releases', source_direct=asset['browser_download_url'],

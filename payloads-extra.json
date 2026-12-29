@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payload Catalog",
-  "icons_url": "icons.json?v=645ce78484fe3bf5",
+  "icons_url": "icons.json?v=f626bb151763d0c1",
   "payloads": [
     {
       "id": "fps-monitor-panel",
@@ -933,6 +933,19 @@
       "category": "Monitoring & Debugging",
       "checksum": "4716f2e9f13bce2f914b1603ec37b175a6e2505c02201037c5f36bbbfbddb6c2",
       "icon_key": "ps5-homeassistant"
+    },
+    {
+      "id": "ps5-download-manager",
+      "name": "PS5 Download Manager",
+      "filename": "PS5-Download-Manager.elf",
+      "url": "https://github.com/jpemendonca/PS5-Download-Manager/releases/download/v2.2.0/PS5-Download-Manager.elf",
+      "source": "https://github.com/jpemendonca/PS5-Download-Manager/releases",
+      "source_direct": "https://github.com/jpemendonca/PS5-Download-Manager/releases/download/v2.2.0/PS5-Download-Manager.elf",
+      "version": "v2.2.0",
+      "last_update": "2026-12-27",
+      "category": "Utilities & Tools",
+      "description": "Download manager for PS5 with HTTP and BitTorrent support, PKG installation, and archive extraction",
+      "icon_key": "ps5-download-manager"
     }
   ]
 }

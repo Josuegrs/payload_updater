@@ -38,7 +38,7 @@ https://raw.githubusercontent.com/Josuegrs/payload_updater/main/payloads-extra.j
 - [rawalakshay / fps-monitor-panel](https://github.com/rawalakshay/fps-monitor-panel) - **FPS Monitor**
 - [ps5-payload-dev / ftpsrv](https://github.com/ps5-payload-dev/ftpsrv) - **ftpsrv**
 - [drakmor / ftpsrv](https://github.com/drakmor/ftpsrv) - **ftpsrv-drakmor**
-- [earthonion / garlic-savemgr](https://git.etawen.dev/earthonion/garlic-savemgr) - **garlic-savemgr**
+- [earthonion / garlic-savemgr](https://github.com/earthonion/garlic-savemgr) - **garlic-savemgr**
 - [StonedModder / Ghostcontrol-PS5-USB-Controller-Patcher](https://github.com/StonedModder/Ghostcontrol-PS5-USB-Controller-Patcher) - **Ghostcontrol**
 - [X-F1REBALL-X / HearBridge-PS5](https://github.com/X-F1REBALL-X/HearBridge-PS5) - **HearBridge-PS5**
 - [disco-trooper / hush](https://github.com/disco-trooper/hush) - **Hush**
@@ -63,6 +63,7 @@ https://raw.githubusercontent.com/Josuegrs/payload_updater/main/payloads-extra.j
 - [notmaj0r / ProsperoMgr](https://github.com/notmaj0r/ProsperoMgr) - **ProsperoMgr**
 - [illusionyy / ps-patch-system](https://github.com/illusionyy/ps-patch-system) - **ps-patch-system**
 - [gasb07 / ps4mount](https://github.com/gasb07/ps4mount) - **PS4Mount**
+- [jpemendonca / PS5-Download-Manager](https://github.com/jpemendonca/PS5-Download-Manager) - **PS5 Download Manager**
 - [fvaha / ps5-dualsense-deadzone-13.60](https://github.com/fvaha/ps5-dualsense-deadzone-13.60) - **PS5 DualSense Deadzone (13.60)**
 - [gcoding97 / PS5-Game-Compressor](https://github.com/gcoding97/PS5-Game-Compressor) - **PS5 Game Compressor**
 - [deox1111 / ps5-library](https://github.com/deox1111/ps5-library) - **PS5 Library**

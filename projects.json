@@ -63,9 +63,9 @@
   {
     "id": "garlic-savemgr",
     "name": "garlic-savemgr",
-    "base": "https://git.etawen.dev/earthonion/garlic-savemgr",
+    "base": "https://github.com/earthonion/garlic-savemgr",
     "repo": "earthonion/garlic-savemgr",
-    "host": "forgejo",
+    "host": "github",
     "asset_pattern": ".*\\.elf",
     "category": "Utilities & Tools",
     "description": "PS5 save decrypt/encrypt/browse with embedded web UI."
@@ -624,5 +624,16 @@
     "category": "Utilities & Tools",
     "description": "A PS5 game workspace with native FPKG mounting, USB installation, live diagnostics and a multilingual web interface",
     "icon_url": "https://raw.githubusercontent.com/devchmod/TITAN-CORE/main/ps5/icon0.png"
+  },
+  {
+    "id": "ps5-download-manager",
+    "name": "PS5 Download Manager",
+    "base": "https://github.com/jpemendonca/PS5-Download-Manager",
+    "repo": "jpemendonca/PS5-Download-Manager",
+    "host": "github",
+    "asset_pattern": "PS5-Download-Manager\\.elf",
+    "category": "Utilities & Tools",
+    "description": "Download manager for PS5 with HTTP and BitTorrent support, PKG installation, and archive extraction",
+    "icon_url": "https://raw.githubusercontent.com/jpemendonca/PS5-Download-Manager/main/assets/launcher/icon0.png"
   }
 ]
