@@ -201,6 +201,16 @@
     "description": "Kstuff-NG payload for PS5 firmware 1.00 to 13.60"
   },
   {
+    "id": "kstuff-ng-p2k",
+    "name": "kstuff-ng-p2k",
+    "base": "https://github.com/Pharaoh2k/kstuff-ng-p2k",
+    "repo": "Pharaoh2k/kstuff-ng-p2k",
+    "host": "github",
+    "asset_pattern": "kstuff-ng-p2k-.*\\.elf",
+    "category": "System & Jailbreak",
+    "description": "Kstuff-NG fork for PS5 firmware 1.00 to 14.42"
+  },
+  {
     "id": "ftpsrv-drakmor",
     "name": "ftpsrv-drakmor",
     "base": "https://github.com/drakmor/ftpsrv",

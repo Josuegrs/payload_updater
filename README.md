@@ -47,6 +47,7 @@ https://raw.githubusercontent.com/Josuegrs/payload_updater/main/payloads-extra.j
 - [quer3q / kraken-mount](https://github.com/quer3q/kraken-mount) - **Kraken Mount**
 - [EchoStretch / kstuff-lite](https://github.com/EchoStretch/kstuff-lite) - **kstuff-lite**
 - [EchoStretch / kstuff-ng](https://github.com/EchoStretch/kstuff-ng) - **kstuff-ng**
+- [Pharaoh2k / kstuff-ng-p2k](https://github.com/Pharaoh2k/kstuff-ng-p2k) - **kstuff-ng-p2k**
 - [itsPLK / PS5-Lapy-JB-Daemon](https://github.com/itsPLK/PS5-Lapy-JB-Daemon) - **Lapy-JB-Daemon**
 - [ZiZc3 / LiveShell](https://github.com/ZiZc3/LiveShell) - **LiveShell**
 - [drakmor / nanoDNS](https://github.com/drakmor/nanoDNS) - **nanoDNS**
