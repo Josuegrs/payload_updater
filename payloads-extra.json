@@ -974,6 +974,32 @@
       "category": "Monitoring & Debugging",
       "checksum": "4716f2e9f13bce2f914b1603ec37b175a6e2505c02201037c5f36bbbfbddb6c2",
       "icon_key": "ps5-homeassistant"
+    },
+    {
+      "id": "ps5-fgng",
+      "name": "PS5 FGNG",
+      "filename": "ps5-fg-ng-1.0.0.elf",
+      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0.elf",
+      "source": "https://github.com/Swordpdf/ps5-fgng/releases",
+      "source_direct": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0.elf",
+      "version": "v1.0.0",
+      "last_update": "2026-12-19",
+      "category": "Utilities & Tools",
+      "description": "FrameGen NextGeneration for PS5 and PS5 Pro with MOTION and FSR3 (game version 01.002.001)",
+      "checksum": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156"
+    },
+    {
+      "id": "ps5-fgng-lsfg4",
+      "name": "PS5 FGNG (LSFG 4)",
+      "filename": "ps5-fg-ng-1.0.0-lsfg4.elf",
+      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0-lsfg4.elf",
+      "source": "https://github.com/Swordpdf/ps5-fgng/releases",
+      "source_direct": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0-lsfg4.elf",
+      "version": "v1.0.0",
+      "last_update": "2026-12-19",
+      "category": "Utilities & Tools",
+      "description": "PS5 FGNG variant using LSFG 4.0 (requires a locally generated LSFG pack; 4K output only)",
+      "checksum": "14d3dd14358d66d9eb28c3e7163890781738f6af61247ebde5f914cb271929a0"
     }
   ]
 }

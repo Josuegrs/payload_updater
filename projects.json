@@ -655,5 +655,25 @@
     "category": "Utilities & Tools",
     "description": "Download manager for PS5 with HTTP and BitTorrent support, PKG installation, and archive extraction",
     "icon_url": "https://raw.githubusercontent.com/jpemendonca/PS5-Download-Manager/main/assets/launcher/icon0.png"
+  },
+  {
+    "id": "ps5-fgng",
+    "name": "PS5 FGNG",
+    "base": "https://github.com/Swordpdf/ps5-fgng",
+    "repo": "Swordpdf/ps5-fgng",
+    "host": "github",
+    "asset_pattern": "ps5-fg-ng-1\\.0\\.0\\.elf",
+    "category": "Utilities & Tools",
+    "description": "FrameGen NextGeneration for PS5 and PS5 Pro with MOTION and FSR3 (game version 01.002.001)"
+  },
+  {
+    "id": "ps5-fgng-lsfg4",
+    "name": "PS5 FGNG (LSFG 4)",
+    "base": "https://github.com/Swordpdf/ps5-fgng",
+    "repo": "Swordpdf/ps5-fgng",
+    "host": "github",
+    "asset_pattern": "ps5-fg-ng-1\\.0\\.0-lsfg4\\.elf",
+    "category": "Utilities & Tools",
+    "description": "PS5 FGNG variant using LSFG 4.0 (requires a locally generated LSFG pack; 4K output only)"
   }
 ]
