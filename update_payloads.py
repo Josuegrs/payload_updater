@@ -98,7 +98,8 @@ def build(fetch=get_json, hash_asset=asset_hash, continue_on_error=False):
             if release is not newest_release:
                 print(f'INFO: {project["name"]}: latest release {newest_release["tag_name"]} has no matching standalone asset; using {release["tag_name"]}')
             asset = assets[0]
-            items.append(dict(id=project['id'], name=project['name'], filename=asset['name'],
+            items.append(dict(id=project['id'], name=project['name'],
+                filename=project.get('catalog_filename', asset['name']),
                 url=asset['browser_download_url'], source=base + '/releases', source_direct=asset['browser_download_url'],
                 version=release['tag_name'], last_update=release['published_at'][:10],
                 category=project['category'], description=project['description'] +

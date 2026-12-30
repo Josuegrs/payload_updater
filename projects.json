@@ -919,6 +919,7 @@
     "repo": "Fenix46/kstuff-ng-14.xx",
     "host": "github",
     "asset_pattern": "kstuff\\.elf",
+    "catalog_filename": "ElKerninoStuff.elf",
     "category": "System & Jailbreak",
     "description": "PS5 14.xx kstuff-ng continuation with no-TF patches, FPKG and FSELF support, and integrated rest-mode handling.",
     "details_url": "https://raw.githubusercontent.com/Fenix46/kstuff-ng-14.xx/main/README.md",
