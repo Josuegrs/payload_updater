@@ -1,6 +1,7 @@
 """Copy icons from matching entries in the official Payload Manager catalog."""
 import hashlib
 import base64
+import io
 import json
 import mimetypes
 import re
@@ -8,11 +9,45 @@ from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 from urllib.request import Request, urlopen
 
+from PIL import Image
+
 ROOT = Path(__file__).resolve().parent
 OFFICIAL = 'https://itsplk.github.io/ps5-payloads-mirror/payloads_v2.json'
 DISABLED = {'playtime', 'ps5-dualsense-deadzone-1360'}
 EXCLUDED_OFFICIAL_SOURCES = {'github.com/itsplk/pldmgr'}
 EXCLUDED_OFFICIAL_IDS = {'pldmgr'}
+MAX_ICON_LENGTH = 12288
+
+
+def normalize_icon(data):
+    """Return a Payload Manager compatible, bounded raster icon when needed."""
+    if not data.startswith(('data:image/png;base64,', 'data:image/jpeg;base64,',
+                            'data:image/svg+xml;base64,')):
+        if not data.startswith('data:image/'):
+            return None
+    if len(data) <= MAX_ICON_LENGTH and not data.startswith('data:image/vnd.microsoft.icon;'):
+        return data
+
+    try:
+        raw = base64.b64decode(data.split(',', 1)[1], validate=True)
+        with Image.open(io.BytesIO(raw)) as source:
+            source.load()
+            image = source.convert('RGBA')
+    except Exception:
+        return None
+
+    for size in (64, 48, 32, 24, 16):
+        scaled = image.copy()
+        scaled.thumbnail((size, size), Image.Resampling.LANCZOS)
+        for colors in (128, 64, 32):
+            candidate = scaled.convert('RGB') if 'A' not in scaled.getbands() else scaled
+            candidate = candidate.quantize(colors=colors, method=Image.Quantize.FASTOCTREE)
+            output = io.BytesIO()
+            candidate.save(output, format='PNG', optimize=True)
+            encoded = 'data:image/png;base64,' + base64.b64encode(output.getvalue()).decode('ascii')
+            if len(encoded) <= MAX_ICON_LENGTH:
+                return encoded
+    return None
 
 def icons_url(icons):
     content = json.dumps(icons, sort_keys=True, ensure_ascii=False).encode('utf-8')
@@ -106,6 +141,8 @@ def sync(projects, items, icons, fetch):
             if not content_type.startswith('image/'):
                 content_type = mimetypes.guess_type(project['icon_url'])[0] or 'image/png'
             data = f'data:{content_type};base64,' + base64.b64encode(image).decode('ascii')
+        if data:
+            data = normalize_icon(data)
         if data:
             result[item['id']] = data
             item['icon_key'] = item['id']
