@@ -910,5 +910,17 @@
     "asset_pattern": "PoorDS4\\.elf",
     "category": "Utilities & Tools",
     "description": "PS5 controller bridge that lets DualShock 4 controllers act as DualSense controllers"
+  },
+  {
+    "id": "elkerninostuff",
+    "name": "ElKerninoStuff",
+    "base": "https://github.com/Fenix46/kstuff-ng-14.xx",
+    "repo": "Fenix46/kstuff-ng-14.xx",
+    "host": "github",
+    "asset_pattern": "kstuff\\.elf",
+    "category": "System & Jailbreak",
+    "description": "PS5 14.xx kstuff-ng continuation with no-TF patches, FPKG and FSELF support, and integrated rest-mode handling.",
+    "details_url": "https://raw.githubusercontent.com/Fenix46/kstuff-ng-14.xx/main/README.md",
+    "icon_url": "https://raw.githubusercontent.com/Fenix46/kstuff-ng-14.xx/main/.github/assets/elkerninostuff-icon.jpg"
   }
 ]
