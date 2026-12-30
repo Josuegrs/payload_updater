@@ -687,5 +687,16 @@
     "description": "PS5 14.00-14.42 no-TF continuation of kstuff-ng (FPKG, FSELF, integrated rest-mode handling).",
     "details_url": "https://raw.githubusercontent.com/Fenix46/kstuff-ng-14.xx/main/README.md",
     "icon_url": "https://raw.githubusercontent.com/Fenix46/kstuff-ng-14.xx/main/.github/assets/elkerninostuff-icon.jpg"
+  },
+  {
+    "id": "nexhen",
+    "name": "nexHEN",
+    "base": "https://github.com/ItsJokerZz/nexHEN",
+    "repo": "ItsJokerZz/nexHEN",
+    "host": "github",
+    "asset_pattern": "nexHEN-PS5\\.elf",
+    "category": "System & Jailbreak",
+    "description": "PS5 homebrew enabler and Toolbox with game patches, plugins, package installs, cheats, and payload management",
+    "icon_url": "https://raw.githubusercontent.com/ItsJokerZz/nexHEN/release/source/bootstrapper/assets/images/icons/logo.png"
   }
 ]

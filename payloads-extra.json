@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payload Catalog",
-  "icons_url": "icons.json?v=50b5b36abc637ba5",
+  "icons_url": "icons.json?v=cb1ce7f6f2fd4958",
   "payloads": [
     {
       "id": "fps-monitor-panel",
@@ -1015,6 +1015,20 @@
       "checksum": "01d2ae7ef4a1b4249bb17ac0ae6a6339cd2733dcc59860184d3a61b0f771a0ee",
       "details_url": "https://raw.githubusercontent.com/Fenix46/kstuff-ng-14.xx/main/README.md",
       "icon_key": "elkerninostuff"
+    },
+    {
+      "id": "nexhen",
+      "name": "nexHEN",
+      "filename": "nexHEN-PS5.elf",
+      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.50/nexHEN-PS5.elf",
+      "source": "https://github.com/ItsJokerZz/nexHEN/releases",
+      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.50/nexHEN-PS5.elf",
+      "version": "v1.50",
+      "last_update": "2026-12-25",
+      "category": "System & Jailbreak",
+      "description": "PS5 homebrew enabler and Toolbox with game patches, plugins, package installs, cheats, and payload management",
+      "checksum": "90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04",
+      "icon_key": "nexhen"
     }
   ]
 }
