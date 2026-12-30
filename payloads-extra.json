@@ -1029,6 +1029,19 @@
       "description": "PS5 homebrew enabler and Toolbox with game patches, plugins, package installs, cheats, and payload management",
       "checksum": "90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04",
       "icon_key": "nexhen"
+    },
+    {
+      "id": "vi-patch",
+      "name": "VI-Patch",
+      "filename": "vi-patch.elf",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.5/vi-patch.elf",
+      "source": "https://github.com/ZiZc3/VI-Patch/releases",
+      "source_direct": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.5/vi-patch.elf",
+      "version": "v1.9.5",
+      "last_update": "2026-12-06",
+      "category": "Utilities & Tools",
+      "description": "PS5 payload with performance, graphics, gameplay, and gore patches for Grand Theft Auto VI",
+      "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6"
     }
   ]
 }

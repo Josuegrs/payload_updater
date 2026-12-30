@@ -95,6 +95,7 @@ https://raw.githubusercontent.com/Josuegrs/payload_updater/main/payloads-extra.j
 - [ps5-payload-dev / shsrv](https://github.com/ps5-payload-dev/shsrv) - **shsrv**
 - [abhi245y / spotless](https://github.com/abhi245y/spotless) - **Spotless**
 - [devchmod / TITAN-CORE](https://github.com/devchmod/TITAN-CORE) - **TITAN CORE**
+- [ZiZc3 / VI-Patch](https://github.com/ZiZc3/VI-Patch) - **VI-Patch**
 - [itsPLK / ps5-webkit-autoloader](https://github.com/itsPLK/ps5-webkit-autoloader) - **WebKit-Autoloader-Installer**
 - [ps5-payload-dev / websrv](https://github.com/ps5-payload-dev/websrv) - **websrv**
 - [ghost1372 / WelcomeHubActivator](https://github.com/ghost1372/WelcomeHubActivator) - **WelcomeHubActivator**

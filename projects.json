@@ -698,5 +698,15 @@
     "category": "System & Jailbreak",
     "description": "PS5 homebrew enabler and Toolbox with game patches, plugins, package installs, cheats, and payload management",
     "icon_url": "https://raw.githubusercontent.com/ItsJokerZz/nexHEN/release/source/bootstrapper/assets/images/icons/logo.png"
+  },
+  {
+    "id": "vi-patch",
+    "name": "VI-Patch",
+    "base": "https://github.com/ZiZc3/VI-Patch",
+    "repo": "ZiZc3/VI-Patch",
+    "host": "github",
+    "asset_pattern": "vi-patch\\.elf",
+    "category": "Utilities & Tools",
+    "description": "PS5 payload with performance, graphics, gameplay, and gore patches for Grand Theft Auto VI"
   }
 ]
