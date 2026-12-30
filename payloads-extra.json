@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payload Catalog",
-  "icons_url": "icons.json?v=03cd260d58c5a5e6",
+  "icons_url": "icons.json?v=8c12dca750866531",
   "payloads": [
     {
       "id": "fps-monitor-panel",
@@ -1094,21 +1094,6 @@
       "category": "Utilities & Tools",
       "description": "PS5 FGNG variant using LSFG 4.0 (requires a locally generated LSFG pack; 4K output only)",
       "checksum": "14d3dd14358d66d9eb28c3e7163890781738f6af61247ebde5f914cb271929a0"
-    },
-    {
-      "id": "elkerninostuff",
-      "name": "ElKerninoStuff",
-      "filename": "kstuff.elf",
-      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.8/kstuff.elf",
-      "source": "https://github.com/Fenix46/kstuff-ng-14.xx/releases",
-      "source_direct": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.8/kstuff.elf",
-      "version": "v0.1.8",
-      "last_update": "2026-12-29",
-      "category": "System & Jailbreak",
-      "description": "Independent kstuff-ng continuation for PS5 14.xx with no-TF patches, FPKG and FSELF support, and integrated rest-mode handling.",
-      "checksum": "01d2ae7ef4a1b4249bb17ac0ae6a6339cd2733dcc59860184d3a61b0f771a0ee",
-      "details_url": "https://raw.githubusercontent.com/Fenix46/kstuff-ng-14.xx/main/README.md",
-      "icon_key": "elkerninostuff"
     },
     {
       "id": "nexhen",

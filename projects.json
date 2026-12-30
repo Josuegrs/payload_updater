@@ -805,18 +805,6 @@
     "description": "PS5 FGNG variant using LSFG 4.0 (requires a locally generated LSFG pack; 4K output only)"
   },
   {
-    "id": "elkerninostuff",
-    "name": "ElKerninoStuff",
-    "base": "https://github.com/Fenix46/kstuff-ng-14.xx",
-    "repo": "Fenix46/kstuff-ng-14.xx",
-    "host": "github",
-    "asset_pattern": "kstuff\\.elf",
-    "category": "System & Jailbreak",
-    "description": "Independent kstuff-ng continuation for PS5 14.xx with no-TF patches, FPKG and FSELF support, and integrated rest-mode handling.",
-    "details_url": "https://raw.githubusercontent.com/Fenix46/kstuff-ng-14.xx/main/README.md",
-    "icon_url": "https://raw.githubusercontent.com/Fenix46/kstuff-ng-14.xx/main/.github/assets/elkerninostuff-icon.jpg"
-  },
-  {
     "id": "nexhen",
     "name": "nexHEN",
     "base": "https://github.com/ItsJokerZz/nexHEN",
