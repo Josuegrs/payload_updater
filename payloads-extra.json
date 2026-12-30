@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payload Catalog",
-  "icons_url": "icons.json?v=4a0c35cbeca4e189",
+  "icons_url": "icons.json?v=5f27cd6e66175b1b",
   "payloads": [
     {
       "id": "fps-monitor-panel",
@@ -1125,6 +1125,20 @@
       "description": "Streams PS5 audio to browsers on the local network with volume, sound modes, and recording controls",
       "checksum": "4cd1c146c5d85a3273fe7175e00f17d9603dc6b89d4c0717d545e677b435ed6f",
       "icon_key": "hearbridge-browser"
+    },
+    {
+      "id": "playbridge",
+      "name": "PlayBridge",
+      "filename": "PlayBridge.elf",
+      "url": "https://github.com/ramalhoboss/PlayBridge/releases/download/v1.9.0/PlayBridge.elf",
+      "source": "https://github.com/ramalhoboss/PlayBridge/releases",
+      "source_direct": "https://github.com/ramalhoboss/PlayBridge/releases/download/v1.9.0/PlayBridge.elf",
+      "version": "v1.9.0",
+      "last_update": "2026-11-17",
+      "category": "Media & Entertainment",
+      "description": "PS5 payload for the PlayBridge Windows app to stream console video and audio to a PC (firmware 13.60)",
+      "checksum": "cd2c2b3e5b681361a1e195495cefc2f4eed995d961548b9457493daf225dd505",
+      "icon_key": "playbridge"
     }
   ]
 }

@@ -65,6 +65,7 @@ https://raw.githubusercontent.com/Josuegrs/payload_updater/main/payloads-extra.j
 - [saawant12 / orbit-store-ps5](https://github.com/saawant12/orbit-store-ps5) - **Orbit Store**
 - [knutwurst / ps5-patchdl](https://github.com/knutwurst/ps5-patchdl) - **PatchDL**
 - [itsPLK / ps5-pkg-manager](https://github.com/itsPLK/ps5-pkg-manager) - **PKG-Manager**
+- [ramalhoboss / PlayBridge](https://github.com/ramalhoboss/PlayBridge) - **PlayBridge**
 - [ghost1372 / PlayTime](https://github.com/ghost1372/PlayTime) - **PlayTime**
 - [X1NONs / PrefBar](https://github.com/X1NONs/PrefBar) - **PrefBar**
 - [AmineWallah / ProsperoGallery](https://github.com/AmineWallah/ProsperoGallery) - **ProsperoGallery**

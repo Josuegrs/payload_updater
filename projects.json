@@ -773,5 +773,16 @@
     "category": "Media & Entertainment",
     "description": "Streams PS5 audio to browsers on the local network with volume, sound modes, and recording controls",
     "icon_url": "https://raw.githubusercontent.com/X-F1REBALL-X/HearBridge-Browser/main/windows/assets/icon.ico"
+  },
+  {
+    "id": "playbridge",
+    "name": "PlayBridge",
+    "base": "https://github.com/ramalhoboss/PlayBridge",
+    "repo": "ramalhoboss/PlayBridge",
+    "host": "github",
+    "asset_pattern": "PlayBridge\\.elf",
+    "category": "Media & Entertainment",
+    "description": "PS5 payload for the PlayBridge Windows app to stream console video and audio to a PC (firmware 13.60)",
+    "icon_url": "https://raw.githubusercontent.com/ramalhoboss/PlayBridge/main/docs/images/playbridge-icon.png"
   }
 ]
