@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payload Catalog",
-  "icons_url": "icons.json?v=4b46a45eed75762a",
+  "icons_url": "icons.json?v=e5a27860d767e9c5",
   "payloads": [
     {
       "id": "fps-monitor-panel",
@@ -772,11 +772,10 @@
       "url": "https://github.com/geodox/ps5-discord-ng/releases/download/26.12.26b-beta/ps5-discord-ng.elf",
       "source": "https://github.com/geodox/ps5-discord-ng/releases",
       "source_direct": "https://github.com/geodox/ps5-discord-ng/releases/download/26.12.26b-beta/ps5-discord-ng.elf",
-      "details_url": "https://raw.githubusercontent.com/geodox/ps5-discord-ng/main/README.md",
       "version": "26.12.26b-beta",
       "last_update": "2026-12-27",
       "category": "Social",
-      "description": "Discord Game Base voice chat without PSN, native Voice Overlay, and Go Live streaming up to 4K60 with DAVE E2EE.",
+      "description": "Discord Game Base voice chat without PSN, native Voice Overlay, and Go Live streaming up to 4K60 with DAVE E2EE. (pre-release / beta)",
       "checksum": "5c56b9b9ffa5a5315c7340b522c5f9e67f9d50f970097cfeae888e24a0a3e163"
     },
     {
@@ -814,12 +813,12 @@
       "url": "https://github.com/Euphoric-Dev/HomeHider/releases/download/RELEASE-V2.1/HomeHider.elf",
       "source": "https://github.com/Euphoric-Dev/HomeHider/releases",
       "source_direct": "https://github.com/Euphoric-Dev/HomeHider/releases/download/RELEASE-V2.1/HomeHider.elf",
-      "details_url": "https://raw.githubusercontent.com/Euphoric-Dev/HomeHider/main/README.md",
-      "version": "v2.1.0",
+      "version": "RELEASE-V2.1",
       "last_update": "2026-10-28",
       "category": "Utilities & Tools",
       "description": "Customize the PS5 home screen by hiding tiles, organizing games into folders, renaming apps, changing icons and backgrounds, and setting video wallpapers.",
-      "checksum": "ba4e135e11a2528048b1b5c21c252fed450c59a156203ff765e7bbffb82265ac"
+      "checksum": "ba4e135e11a2528048b1b5c21c252fed450c59a156203ff765e7bbffb82265ac",
+      "details_url": "https://raw.githubusercontent.com/Euphoric-Dev/HomeHider/main/README.md"
     },
     {
       "id": "hush",
@@ -856,11 +855,10 @@
       "url": "https://github.com/J7mbo/nasbridge-ps5/releases/download/v0.8.0-beta.2/NASBridge-0.8.0.elf",
       "source": "https://github.com/J7mbo/nasbridge-ps5/releases",
       "source_direct": "https://github.com/J7mbo/nasbridge-ps5/releases/download/v0.8.0-beta.2/NASBridge-0.8.0.elf",
-      "details_url": "https://raw.githubusercontent.com/J7mbo/nasbridge-ps5/main/README.md",
       "version": "v0.8.0-beta.2",
       "last_update": "2026-11-27",
       "category": "Networking & Servers",
-      "description": "Browse and install games from a NAS over WebDAV or SMB, with a resumable transfer queue and a PS5 dashboard.",
+      "description": "Browse and install games from a NAS over WebDAV or SMB, with a resumable transfer queue and a PS5 dashboard. (pre-release / beta)",
       "checksum": "700dfbc8f4814978c1fd8f18b5e04f23894ef117144bd4914e7ee03e99946f3b",
       "icon_key": "nasbridge-ps5"
     },
@@ -871,7 +869,6 @@
       "url": "https://github.com/TheCriicom/omega-dashboard/releases/download/v2026.10.16.1/omega-installer.elf",
       "source": "https://github.com/TheCriicom/omega-dashboard/releases",
       "source_direct": "https://github.com/TheCriicom/omega-dashboard/releases/download/v2026.10.16.1/omega-installer.elf",
-      "details_url": "https://raw.githubusercontent.com/TheCriicom/omega-dashboard/main/README.md",
       "version": "v2026.10.16.1",
       "last_update": "2026-10-16",
       "category": "Utilities & Tools",
@@ -982,12 +979,12 @@
       "url": "https://github.com/geodox/ps5-wh-widgets/releases/download/26.12.22a-beta/wh_bridge.elf",
       "source": "https://github.com/geodox/ps5-wh-widgets/releases",
       "source_direct": "https://github.com/geodox/ps5-wh-widgets/releases/download/26.12.22a-beta/wh_bridge.elf",
-      "details_url": "https://raw.githubusercontent.com/geodox/ps5-wh-widgets/main/README.md",
       "version": "26.12.22a-beta",
       "last_update": "2026-12-22",
       "category": "Customization",
-      "description": "Custom native-backed widgets for the PS5 Welcome Hub, injected at runtime from a single ELF payload.",
-      "checksum": "875c2be5bb26c63cf9dc4852d56f0c91cf62bf964b8c66c9a24fad78af873542"
+      "description": "Custom native-backed widgets for the PS5 Welcome Hub, injected at runtime from a single ELF payload. (pre-release / beta)",
+      "checksum": "875c2be5bb26c63cf9dc4852d56f0c91cf62bf964b8c66c9a24fad78af873542",
+      "details_url": "https://raw.githubusercontent.com/geodox/ps5-wh-widgets/main/README.md"
     },
     {
       "id": "ps5-patchdl",
@@ -1078,7 +1075,6 @@
       "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.9/ps5cleanup_v1.9.elf",
       "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases",
       "source_direct": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.9/ps5cleanup_v1.9.elf",
-      "details_url": "https://raw.githubusercontent.com/xXBneutzerNameXx/PS5-Cleanup/main/README.md",
       "version": "v1.9",
       "last_update": "2026-12-23",
       "category": "Utilities & Tools",
