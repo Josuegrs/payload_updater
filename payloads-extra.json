@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payload Catalog",
-  "icons_url": "icons.json?v=e1e959bae898b758",
+  "icons_url": "icons.json?v=0c36b1a8bbab2413",
   "payloads": [
     {
       "id": "fps-monitor-panel",
@@ -1097,6 +1097,20 @@
       "description": "Makes supported Switch Pro and Xbox 360/XInput controllers work as a DualSense on PS5",
       "checksum": "4a5f08d13cd7250e5af041bd1e35839ecaf95495d54ff10088ccab59352a06e3",
       "icon_key": "anycontroller"
+    },
+    {
+      "id": "bluev",
+      "name": "BlueV",
+      "filename": "bluev.elf",
+      "url": "https://github.com/0xZ3n0x/BlueV/releases/download/v0.5.0/bluev.elf",
+      "source": "https://github.com/0xZ3n0x/BlueV/releases",
+      "source_direct": "https://github.com/0xZ3n0x/BlueV/releases/download/v0.5.0/bluev.elf",
+      "version": "v0.5.0",
+      "last_update": "2026-11-09",
+      "category": "Media & Entertainment",
+      "description": "Streams PS5 audio to Bluetooth speakers and headphones with a web control page",
+      "checksum": "16b9912160119eb3a6561738a29aad03d4e549594a802734f61edbeed60358e8",
+      "icon_key": "bluev"
     }
   ]
 }

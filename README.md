@@ -31,6 +31,7 @@ https://raw.githubusercontent.com/Josuegrs/payload_updater/main/payloads-extra.j
 - [BestPig / BackPork](https://github.com/BestPig/BackPork) - **BackPork**
 - [ItsBlurf / BFpilot](https://github.com/ItsBlurf/BFpilot) - **BFpilot**
 - [XXD3V3L0P3RXX / BlackwireSMB](https://github.com/XXD3V3L0P3RXX/BlackwireSMB) - **Blackwire SMB**
+- [0xZ3n0x / BlueV](https://github.com/0xZ3n0x/BlueV) - **BlueV**
 - [notmaj0r / CheatRunner](https://github.com/notmaj0r/CheatRunner) - **CheatRunner**
 - [igorwojda / ps5-disk-space-analyzer](https://github.com/igorwojda/ps5-disk-space-analyzer) - **Disk Space Analyzer**
 - [oso7735 / DriveHop](https://github.com/oso7735/DriveHop) - **DriveHop**

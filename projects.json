@@ -751,5 +751,16 @@
     "category": "Utilities & Tools",
     "description": "Makes supported Switch Pro and Xbox 360/XInput controllers work as a DualSense on PS5",
     "icon_url": "https://avatars.githubusercontent.com/u/138079832?v=4"
+  },
+  {
+    "id": "bluev",
+    "name": "BlueV",
+    "base": "https://github.com/0xZ3n0x/BlueV",
+    "repo": "0xZ3n0x/BlueV",
+    "host": "github",
+    "asset_pattern": "bluev\\.elf",
+    "category": "Media & Entertainment",
+    "description": "Streams PS5 audio to Bluetooth speakers and headphones with a web control page",
+    "icon_url": "https://raw.githubusercontent.com/0xZ3n0x/BlueV/main/assets/icon0.png"
   }
 ]
