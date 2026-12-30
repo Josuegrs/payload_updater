@@ -713,6 +713,20 @@
       "checksum": "569984f2b22da5f6bb2a266ce166fde5a83a77f1765cf72e8e86764ccea1dc04"
     },
     {
+      "id": "ps5-discord-ng",
+      "name": "ps5-discord-ng",
+      "filename": "ps5-discord-ng.elf",
+      "url": "https://github.com/geodox/ps5-discord-ng/releases/download/26.12.26b-beta/ps5-discord-ng.elf",
+      "source": "https://github.com/geodox/ps5-discord-ng/releases",
+      "source_direct": "https://github.com/geodox/ps5-discord-ng/releases/download/26.12.26b-beta/ps5-discord-ng.elf",
+      "details_url": "https://raw.githubusercontent.com/geodox/ps5-discord-ng/main/README.md",
+      "version": "26.12.26b-beta",
+      "last_update": "2026-12-27",
+      "category": "Social",
+      "description": "Discord Game Base voice chat without PSN, native Voice Overlay, and Go Live streaming up to 4K60 with DAVE E2EE.",
+      "checksum": "5c56b9b9ffa5a5315c7340b522c5f9e67f9d50f970097cfeae888e24a0a3e163"
+    },
+    {
       "id": "tabshifter",
       "name": "PS5 TabShifter",
       "filename": "TabShifter.elf",

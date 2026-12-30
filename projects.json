@@ -514,6 +514,16 @@
     "description": "In-memory cone or circle deadzone filter for DualSense sticks on PS5 firmware 13.60"
   },
   {
+    "id": "ps5-discord-ng",
+    "name": "ps5-discord-ng",
+    "base": "https://github.com/geodox/ps5-discord-ng",
+    "repo": "geodox/ps5-discord-ng",
+    "host": "github",
+    "asset_pattern": "ps5-discord-ng\\.elf",
+    "category": "Social",
+    "description": "Discord Game Base voice chat without PSN, native Voice Overlay, and Go Live streaming up to 4K60 with DAVE E2EE."
+  },
+  {
     "id": "tabshifter",
     "name": "PS5 TabShifter",
     "base": "https://github.com/xvvulcanvx/PS5-TabShifter",

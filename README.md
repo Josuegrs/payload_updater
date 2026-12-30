@@ -76,6 +76,7 @@ https://raw.githubusercontent.com/Josuegrs/payload_updater/main/payloads-extra.j
 - [gasb07 / ps4mount](https://github.com/gasb07/ps4mount) - **PS4Mount**
 - [jpemendonca / PS5-Download-Manager](https://github.com/jpemendonca/PS5-Download-Manager) - **PS5 Download Manager**
 - [fvaha / ps5-dualsense-deadzone-13.60](https://github.com/fvaha/ps5-dualsense-deadzone-13.60) - **PS5 DualSense Deadzone (13.60)**
+- [geodox / ps5-discord-ng](https://github.com/geodox/ps5-discord-ng) - **ps5-discord-ng**
 - [Swordpdf / ps5-fgng](https://github.com/Swordpdf/ps5-fgng) - **PS5 FGNG**
 - [Swordpdf / ps5-fgng](https://github.com/Swordpdf/ps5-fgng) - **PS5 FGNG (LSFG 4)**
 - [corgan2222 / PS5-Free-Radio-FM](https://github.com/corgan2222/PS5-Free-Radio-FM) - **PS5 Free Radio FM**
