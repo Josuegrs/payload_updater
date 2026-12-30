@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payload Catalog",
-  "icons_url": "icons.json?v=19ff6aa07e446fe7",
+  "icons_url": "icons.json?v=923c8bb7b954824c",
   "payloads": [
     {
       "id": "fps-monitor-panel",
@@ -1234,6 +1234,21 @@
       "icon_key": "elkerninostuff"
     },
     {
+      "id": "elnino-autoloader",
+      "name": "ElNino eymenhuda's Fork",
+      "filename": "eymenhuda-elninoautoloader.elf",
+      "url": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.7/eymenhuda-elninoautoloader.elf",
+      "source": "https://github.com/eymenhuda/elnino-autoloader/releases",
+      "source_direct": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.7/eymenhuda-elninoautoloader.elf",
+      "version": "elnino-v1.0.7",
+      "last_update": "2026-12-27",
+      "category": "System & Jailbreak",
+      "description": "Offline ElNino WebKit autoloader installer for PS5 firmware 14.00-14.42.",
+      "checksum": "43b17b3bb177713469310ce7c7891b03273a78bf4c33eb5971d2440b1b028e81",
+      "details_url": "https://raw.githubusercontent.com/eymenhuda/elnino-autoloader/main/README.md",
+      "icon_key": "elnino-autoloader"
+    },
+    {
       "id": "pswloader",
       "name": "PSWloader",
       "filename": "PSWloader_v1.4.22.elf",
@@ -1303,21 +1318,6 @@
       "category": "Monitoring & Debugging",
       "checksum": "4716f2e9f13bce2f914b1603ec37b175a6e2505c02201037c5f36bbbfbddb6c2",
       "icon_key": "ps5-homeassistant"
-    },
-    {
-      "id": "elnino-autoloader",
-      "name": "ElNino eymenhuda's Fork",
-      "filename": "eymenhuda-elninoautoloader.elf",
-      "url": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.7/eymenhuda-elninoautoloader.elf",
-      "source": "https://github.com/eymenhuda/elnino-autoloader/releases",
-      "source_direct": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.7/eymenhuda-elninoautoloader.elf",
-      "version": "elnino-v1.0.7",
-      "last_update": "2026-12-27",
-      "category": "System & Jailbreak",
-      "description": "Offline ElNino WebKit autoloader installer for PS5 firmware 14.00-14.42.",
-      "checksum": "43b17b3bb177713469310ce7c7891b03273a78bf4c33eb5971d2440b1b028e81",
-      "details_url": "https://raw.githubusercontent.com/eymenhuda/elnino-autoloader/main/README.md",
-      "icon_key": "elnino-autoloader"
     }
   ]
 }
