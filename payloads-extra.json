@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payload Catalog",
-  "icons_url": "icons.json?v=923c8bb7b954824c",
+  "icons_url": "icons.json?v=42d22db86fefe8ac",
   "payloads": [
     {
       "id": "fps-monitor-panel",
@@ -113,15 +113,15 @@
     {
       "id": "ps5-web-file-manager",
       "name": "ps5-web-file-manager",
-      "filename": "web-file-mgr-v1.18.elf",
-      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.18/web-file-mgr-v1.18.elf",
+      "filename": "web-file-mgr-v1.19.elf",
+      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.19/web-file-mgr-v1.19.elf",
       "source": "https://github.com/owendswang/ps5-web-file-manager/releases",
-      "source_direct": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.18/web-file-mgr-v1.18.elf",
-      "version": "v1.18",
-      "last_update": "2026-12-22",
+      "source_direct": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.19/web-file-mgr-v1.19.elf",
+      "version": "v1.19",
+      "last_update": "2026-12-30",
       "category": "Utilities & Tools",
       "description": "A file manager for PS5 with a web UI",
-      "checksum": "256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8",
+      "checksum": "c1f6cbbb0d38036cb86cb3e76c82e7bdf47d9cb108df84aca08d91b30db4712c",
       "icon_key": "ps5-web-file-manager"
     },
     {
@@ -1012,6 +1012,20 @@
       "description": "A companion payload that enables third-party USB and Bluetooth controllers on jailbroken PS5 consoles",
       "checksum": "9252b95bdf019f83628e454d03c15709fd2a59abf1f218e3d02f141eae1e9a19",
       "icon_key": "ghostcontrol"
+    },
+    {
+      "id": "haul",
+      "name": "Haul",
+      "filename": "haul.elf",
+      "url": "https://github.com/Dang3rZone/Haul/releases/download/v2.4.3/haul.elf",
+      "source": "https://github.com/Dang3rZone/Haul/releases",
+      "source_direct": "https://github.com/Dang3rZone/Haul/releases/download/v2.4.3/haul.elf",
+      "version": "v2.4.3",
+      "last_update": "2026-12-26",
+      "category": "Utilities & Tools",
+      "description": "A PS5 game storage and file manager for moving, backing up, and managing games across internal, M.2, USB, and network storage.",
+      "checksum": "d3664dd79c0c3e074773dc01134643a77c9242068b7a01e8d1cd4b0813125bea",
+      "icon_key": "haul"
     },
     {
       "id": "titan-core",
