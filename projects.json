@@ -912,5 +912,17 @@
     "description": "PS5 14.xx kstuff-ng continuation with no-TF patches, FPKG and FSELF support, and integrated rest-mode handling.",
     "details_url": "https://raw.githubusercontent.com/Fenix46/kstuff-ng-14.xx/main/README.md",
     "icon_url": "https://raw.githubusercontent.com/Fenix46/kstuff-ng-14.xx/main/.github/assets/elkerninostuff-icon.jpg"
+  },
+  {
+    "id": "elnino-autoloader",
+    "name": "ElNino eymenhuda's Fork",
+    "base": "https://github.com/eymenhuda/elnino-autoloader",
+    "repo": "eymenhuda/elnino-autoloader",
+    "host": "github",
+    "asset_pattern": "eymenhuda-elninoautoloader\\.elf$",
+    "category": "System & Jailbreak",
+    "description": "Offline ElNino WebKit autoloader installer for PS5 firmware 14.00-14.42.",
+    "details_url": "https://raw.githubusercontent.com/eymenhuda/elnino-autoloader/main/README.md",
+    "icon_url": "https://raw.githubusercontent.com/eymenhuda/elnino-autoloader/main/assets/icon.ico"
   }
 ]

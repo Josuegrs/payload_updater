@@ -37,6 +37,7 @@ https://raw.githubusercontent.com/Josuegrs/payload_updater/main/payloads-extra.j
 - [oso7735 / DriveHop](https://github.com/oso7735/DriveHop) - **DriveHop**
 - [ps5-payload-dev / elfldr](https://github.com/ps5-payload-dev/elfldr) - **elfldr**
 - [Fenix46 / kstuff-ng-14.xx](https://github.com/Fenix46/kstuff-ng-14.xx) - **ElKerninoStuff**
+- [eymenhuda / elnino-autoloader](https://github.com/eymenhuda/elnino-autoloader) - **ElNino eymenhuda's Fork**
 - [etaHEN / etaHEN](https://github.com/etaHEN/etaHEN) - **etaHEN**
 - [FGGstore / FGG-Unpack](https://github.com/FGGstore/FGG-Unpack) - **FGG Unpack**
 - [FGGstore / FGG-PlayPods](https://github.com/FGGstore/FGG-PlayPods) - **FGG-PlayPods**
