@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payload Catalog",
-  "icons_url": "icons.json?v=03cd260d58c5a5e6",
+  "icons_url": "icons.json?v=88c83f91cf9969fd",
   "payloads": [
     {
       "id": "fps-monitor-panel",
@@ -291,20 +291,6 @@
       "description": "PS5 debugger payload - userland TCP wire-protocol server hosted inside SceShellCore.",
       "checksum": "a71392faca9a02439973f82daac72180f22a1bae1054b6f3d8dae81af22bddf1",
       "icon_key": "ps5debug-ng"
-    },
-    {
-      "id": "kstuff-lite",
-      "name": "kstuff-lite",
-      "filename": "kstuff.elf",
-      "url": "https://github.com/EchoStretch/kstuff-lite/releases/download/v1.11/kstuff.elf",
-      "source": "https://github.com/EchoStretch/kstuff-lite/releases",
-      "source_direct": "https://github.com/EchoStretch/kstuff-lite/releases/download/v1.11/kstuff.elf",
-      "version": "v1.11",
-      "last_update": "2026-09-20",
-      "category": "System & Jailbreak",
-      "description": "Lite version of kstuff",
-      "checksum": "ab9a6cb4d3b1daf139d4d646e402b1cf569071acd64599c936d7a3a6164dc779",
-      "icon_key": "kstuff-lite"
     },
     {
       "id": "kstuff-ng",

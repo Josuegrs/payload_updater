@@ -211,16 +211,6 @@
     "description": "PS5 debugger payload - userland TCP wire-protocol server hosted inside SceShellCore."
   },
   {
-    "id": "kstuff-lite",
-    "name": "kstuff-lite",
-    "base": "https://github.com/EchoStretch/kstuff-lite",
-    "repo": "EchoStretch/kstuff-lite",
-    "host": "github",
-    "asset_pattern": ".*\\.elf",
-    "category": "System & Jailbreak",
-    "description": "Lite version of kstuff"
-  },
-  {
     "id": "kstuff-ng",
     "name": "kstuff-ng (13.60 and below)",
     "base": "https://github.com/EchoStretch/kstuff-ng",

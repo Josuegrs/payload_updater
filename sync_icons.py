@@ -14,8 +14,8 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parent
 OFFICIAL = 'https://itsplk.github.io/ps5-payloads-mirror/payloads_v2.json'
 DISABLED = {'playtime', 'ps5-dualsense-deadzone-1360'}
-EXCLUDED_OFFICIAL_SOURCES = {'github.com/itsplk/pldmgr', 'github.com/saawant12/orbit-store-ps5'}
-EXCLUDED_OFFICIAL_IDS = {'pldmgr', 'orbit-store-ps5'}
+EXCLUDED_OFFICIAL_SOURCES = {'github.com/itsplk/pldmgr', 'github.com/saawant12/orbit-store-ps5', 'github.com/EchoStretch/kstuff-lite'}
+EXCLUDED_OFFICIAL_IDS = {'pldmgr', 'orbit-store-ps5', 'kstuff-lite'}
 MAX_ICON_LENGTH = 12288
 
 
