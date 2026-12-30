@@ -638,17 +638,6 @@
     "icon_url": "https://raw.githubusercontent.com/TheCriicom/omega-dashboard/main/client/sce_sys/icon0.png"
   },
   {
-    "id": "orbit-store-ps5",
-    "name": "Orbit Store",
-    "base": "https://github.com/saawant12/orbit-store-ps5",
-    "repo": "saawant12/orbit-store-ps5",
-    "host": "github",
-    "asset_pattern": "orbit_store\\.elf",
-    "category": "Utilities & Tools",
-    "description": "A PS5 download manager with a browser interface and native TV app",
-    "icon": false
-  },
-  {
     "id": "ps5diag",
     "name": "PS5Diag",
     "base": "https://github.com/tojala1998/PS5Diag",

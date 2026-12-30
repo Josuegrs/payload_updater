@@ -877,19 +877,6 @@
       "icon_key": "omega-dashboard"
     },
     {
-      "id": "orbit-store-ps5",
-      "name": "Orbit Store",
-      "filename": "orbit_store.elf",
-      "url": "https://github.com/saawant12/orbit-store-ps5/releases/download/v1.9.7/orbit_store.elf",
-      "source": "https://github.com/saawant12/orbit-store-ps5/releases",
-      "source_direct": "https://github.com/saawant12/orbit-store-ps5/releases/download/v1.9.7/orbit_store.elf",
-      "version": "v1.9.7",
-      "last_update": "2026-11-23",
-      "category": "Utilities & Tools",
-      "description": "A PS5 download manager with a browser interface and native TV app",
-      "checksum": "4e62fd3f7ab9f81686b22d0f641048ea8a044206fa6a00dc1c87ad7a2ad97f99"
-    },
-    {
       "id": "ps5diag",
       "name": "PS5Diag",
       "filename": "ps5diag.elf",

@@ -69,7 +69,6 @@ https://raw.githubusercontent.com/Josuegrs/payload_updater/main/payloads-extra.j
 - [diegobarbosaa / OmniPad-PS5](https://github.com/diegobarbosaa/OmniPad-PS5) - **OmniPad PS5**
 - [aydencharles / onionHEN](https://github.com/aydencharles/onionHEN) - **onionHEN**
 - [saawant12 / orbit-play-ps5](https://github.com/saawant12/orbit-play-ps5) - **Orbit Play**
-- [saawant12 / orbit-store-ps5](https://github.com/saawant12/orbit-store-ps5) - **Orbit Store**
 - [knutwurst / ps5-patchdl](https://github.com/knutwurst/ps5-patchdl) - **PatchDL**
 - [corgan2222 / ps5-payload-manager](https://github.com/corgan2222/ps5-payload-manager) - **Payload Manager NG**
 - [itsPLK / ps5-pkg-manager](https://github.com/itsPLK/ps5-pkg-manager) - **PKG-Manager**
