@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payload Catalog",
-  "icons_url": "icons.json?v=cc1bafb3661e9ddc",
+  "icons_url": "icons.json?v=b424f423116611f2",
   "payloads": [
     {
       "id": "fps-monitor-panel",
@@ -657,6 +657,20 @@
       "description": "Standalone PS5 payload for compressing, unpacking, validating, and repairing ShadowMountPlus-mounted games",
       "checksum": "5fec05b8a3cb89bafbc97970d5d68d9f31e6fcde873b5523243890e50836592b",
       "icon_key": "ps5-game-compressor"
+    },
+    {
+      "id": "ps5-mango",
+      "name": "PS5 Mango",
+      "filename": "PS5-Mango-v1.1.elf",
+      "url": "https://github.com/LisherSong/PS5-Mango/releases/download/v1.1/PS5-Mango-v1.1.elf",
+      "source": "https://github.com/LisherSong/PS5-Mango/releases",
+      "source_direct": "https://github.com/LisherSong/PS5-Mango/releases/download/v1.1/PS5-Mango-v1.1.elf",
+      "version": "v1.1",
+      "last_update": "2026-10-29",
+      "category": "Utilities & Tools",
+      "description": "A web file manager for PS5 with network shares, archive extraction, PKG management, media playback, and save backup/restore.",
+      "checksum": "4add7a06623e276e320ee67b9d43f1929e9a370273b60e9253717af52da7e04b",
+      "icon_key": "ps5-mango"
     },
     {
       "id": "liveshell",

@@ -473,6 +473,17 @@
     "description": "Standalone PS5 payload for compressing, unpacking, validating, and repairing ShadowMountPlus-mounted games"
   },
   {
+    "id": "ps5-mango",
+    "name": "PS5 Mango",
+    "base": "https://github.com/LisherSong/PS5-Mango",
+    "repo": "LisherSong/PS5-Mango",
+    "host": "github",
+    "asset_pattern": "PS5-Mango-v.*\\.elf",
+    "category": "Utilities & Tools",
+    "description": "A web file manager for PS5 with network shares, archive extraction, PKG management, media playback, and save backup/restore.",
+    "icon_url": "https://raw.githubusercontent.com/LisherSong/PS5-Mango/main/assets/icon0.png"
+  },
+  {
     "id": "liveshell",
     "name": "LiveShell",
     "base": "https://github.com/ZiZc3/LiveShell",

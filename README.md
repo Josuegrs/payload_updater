@@ -77,6 +77,7 @@ https://raw.githubusercontent.com/Josuegrs/payload_updater/main/payloads-extra.j
 - [jpemendonca / PS5-Download-Manager](https://github.com/jpemendonca/PS5-Download-Manager) - **PS5 Download Manager**
 - [fvaha / ps5-dualsense-deadzone-13.60](https://github.com/fvaha/ps5-dualsense-deadzone-13.60) - **PS5 DualSense Deadzone (13.60)**
 - [gcoding97 / PS5-Game-Compressor](https://github.com/gcoding97/PS5-Game-Compressor) - **PS5 Game Compressor**
+- [LisherSong / PS5-Mango](https://github.com/LisherSong/PS5-Mango) - **PS5 Mango**
 - [deox1111 / ps5-library](https://github.com/deox1111/ps5-library) - **PS5 Library**
 - [xvvulcanvx / PS5-TabShifter](https://github.com/xvvulcanvx/PS5-TabShifter) - **PS5 TabShifter**
 - [holdmysocks / ps5-tailscale](https://github.com/holdmysocks/ps5-tailscale) - **PS5 Tailscale**
