@@ -740,5 +740,16 @@
     "category": "Media & Entertainment",
     "description": "Free Radio FM payload for GTA VI with a web interface on port 9180; the separate auto-mvfg companion enables the in-game menu and now-playing card",
     "icon_url": "https://raw.githubusercontent.com/corgan2222/PS5-Free-Radio-FM/main/assets/icon.png"
+  },
+  {
+    "id": "anycontroller",
+    "name": "AnyController",
+    "base": "https://github.com/BallerIsLeet/AnyController",
+    "repo": "BallerIsLeet/AnyController",
+    "host": "github",
+    "asset_pattern": "anycontroller\\.elf",
+    "category": "Utilities & Tools",
+    "description": "Makes supported Switch Pro and Xbox 360/XInput controllers work as a DualSense on PS5",
+    "icon_url": "https://avatars.githubusercontent.com/u/138079832?v=4"
   }
 ]

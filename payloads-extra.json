@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payload Catalog",
-  "icons_url": "icons.json?v=c34371ea08c47bbe",
+  "icons_url": "icons.json?v=e1e959bae898b758",
   "payloads": [
     {
       "id": "fps-monitor-panel",
@@ -1083,6 +1083,20 @@
       "description": "Free Radio FM payload for GTA VI with a web interface on port 9180; the separate auto-mvfg companion enables the in-game menu and now-playing card",
       "checksum": "ed7b0ae80631862a15e9b3267d3fb34f9b9ec88d5819a846627eaae72ebfd481",
       "icon_key": "ps5-free-radio-fm"
+    },
+    {
+      "id": "anycontroller",
+      "name": "AnyController",
+      "filename": "anycontroller.elf",
+      "url": "https://github.com/BallerIsLeet/AnyController/releases/download/v0.1.0/anycontroller.elf",
+      "source": "https://github.com/BallerIsLeet/AnyController/releases",
+      "source_direct": "https://github.com/BallerIsLeet/AnyController/releases/download/v0.1.0/anycontroller.elf",
+      "version": "v0.1.0",
+      "last_update": "2026-10-24",
+      "category": "Utilities & Tools",
+      "description": "Makes supported Switch Pro and Xbox 360/XInput controllers work as a DualSense on PS5",
+      "checksum": "4a5f08d13cd7250e5af041bd1e35839ecaf95495d54ff10088ccab59352a06e3",
+      "icon_key": "anycontroller"
     }
   ]
 }

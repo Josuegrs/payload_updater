@@ -26,6 +26,7 @@ https://raw.githubusercontent.com/Josuegrs/payload_updater/main/payloads-extra.j
 ## Projects
 
 - [fthdgn-gh / Alembic](https://github.com/fthdgn-gh/Alembic) - **Alembic**
+- [BallerIsLeet / AnyController](https://github.com/BallerIsLeet/AnyController) - **AnyController**
 - [elmonomalva0 / Any-Pad-ps5](https://codeberg.org/elmonomalva0/Any-Pad-ps5) - **AnyPad PS5**
 - [BestPig / BackPork](https://github.com/BestPig/BackPork) - **BackPork**
 - [ItsBlurf / BFpilot](https://github.com/ItsBlurf/BFpilot) - **BFpilot**
