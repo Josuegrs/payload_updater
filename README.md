@@ -67,6 +67,7 @@ https://raw.githubusercontent.com/Josuegrs/payload_updater/main/payloads-extra.j
 - [itsPLK / ps5-pkg-manager](https://github.com/itsPLK/ps5-pkg-manager) - **PKG-Manager**
 - [ramalhoboss / PlayBridge](https://github.com/ramalhoboss/PlayBridge) - **PlayBridge**
 - [ghost1372 / PlayTime](https://github.com/ghost1372/PlayTime) - **PlayTime**
+- [ItsBlurf / PoorDS4](https://github.com/ItsBlurf/PoorDS4) - **PoorDS4**
 - [X1NONs / PrefBar](https://github.com/X1NONs/PrefBar) - **PrefBar**
 - [AmineWallah / ProsperoGallery](https://github.com/AmineWallah/ProsperoGallery) - **ProsperoGallery**
 - [notmaj0r / ProsperoMgr](https://github.com/notmaj0r/ProsperoMgr) - **ProsperoMgr**

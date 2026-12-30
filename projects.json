@@ -784,5 +784,15 @@
     "category": "Media & Entertainment",
     "description": "PS5 payload for the PlayBridge Windows app to stream console video and audio to a PC (firmware 13.60)",
     "icon_url": "https://raw.githubusercontent.com/ramalhoboss/PlayBridge/main/docs/images/playbridge-icon.png"
+  },
+  {
+    "id": "poords4",
+    "name": "PoorDS4",
+    "base": "https://github.com/ItsBlurf/PoorDS4",
+    "repo": "ItsBlurf/PoorDS4",
+    "host": "github",
+    "asset_pattern": "PoorDS4\\.elf",
+    "category": "Utilities & Tools",
+    "description": "PS5 controller bridge that lets DualShock 4 controllers act as DualSense controllers"
   }
 ]
