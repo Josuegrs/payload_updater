@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payload Catalog",
-  "icons_url": "icons.json?v=f626bb151763d0c1",
+  "icons_url": "icons.json?v=5856fcdf9d8a2f78",
   "payloads": [
     {
       "id": "fps-monitor-panel",
@@ -293,7 +293,7 @@
       "category": "System & Jailbreak",
       "description": "Kstuff-NG payload for PS5 firmware 14.00 to 14.42",
       "checksum": "4774ca67f714d2ea2e26b7cd24f59ea949ecf51ecd3545908e84b903046df002",
-      "icon_key": "kstuff-ng"
+      "icon_key": "kstuff-ng-14xx"
     },
     {
       "id": "kstuff-ng-p2k",
