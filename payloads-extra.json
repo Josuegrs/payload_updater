@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payload Catalog",
-  "icons_url": "icons.json?v=925c23dd2900d97a",
+  "icons_url": "icons.json?v=c34371ea08c47bbe",
   "payloads": [
     {
       "id": "fps-monitor-panel",
@@ -1069,6 +1069,20 @@
       "category": "Utilities & Tools",
       "description": "GTA VI frame generation and graphics tuning payload for base PS5 consoles (XRS, Lossless and MihawkGen)",
       "checksum": "d57b2bce7dd2918d496f83a2d25cdce49a4a8bbaee48f026d914c720f0769cbd"
+    },
+    {
+      "id": "ps5-free-radio-fm",
+      "name": "PS5 Free Radio FM",
+      "filename": "gta6-free-radio-fm.elf",
+      "url": "https://github.com/corgan2222/PS5-Free-Radio-FM/releases/download/v0.83/gta6-free-radio-fm.elf",
+      "source": "https://github.com/corgan2222/PS5-Free-Radio-FM/releases",
+      "source_direct": "https://github.com/corgan2222/PS5-Free-Radio-FM/releases/download/v0.83/gta6-free-radio-fm.elf",
+      "version": "v0.83",
+      "last_update": "2026-12-11",
+      "category": "Media & Entertainment",
+      "description": "Free Radio FM payload for GTA VI with a web interface on port 9180; the separate auto-mvfg companion enables the in-game menu and now-playing card",
+      "checksum": "ed7b0ae80631862a15e9b3267d3fb34f9b9ec88d5819a846627eaae72ebfd481",
+      "icon_key": "ps5-free-radio-fm"
     }
   ]
 }

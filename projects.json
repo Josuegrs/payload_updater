@@ -729,5 +729,16 @@
     "asset_pattern": "lpz_framegen\\.elf",
     "category": "Utilities & Tools",
     "description": "GTA VI frame generation and graphics tuning payload for base PS5 consoles (XRS, Lossless and MihawkGen)"
+  },
+  {
+    "id": "ps5-free-radio-fm",
+    "name": "PS5 Free Radio FM",
+    "base": "https://github.com/corgan2222/PS5-Free-Radio-FM",
+    "repo": "corgan2222/PS5-Free-Radio-FM",
+    "host": "github",
+    "asset_pattern": "gta6-free-radio-fm\\.elf",
+    "category": "Media & Entertainment",
+    "description": "Free Radio FM payload for GTA VI with a web interface on port 9180; the separate auto-mvfg companion enables the in-game menu and now-playing card",
+    "icon_url": "https://raw.githubusercontent.com/corgan2222/PS5-Free-Radio-FM/main/assets/icon.png"
   }
 ]

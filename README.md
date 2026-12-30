@@ -78,6 +78,7 @@ https://raw.githubusercontent.com/Josuegrs/payload_updater/main/payloads-extra.j
 - [kerrdec97 / ps5-date-time-sync](https://github.com/kerrdec97/ps5-date-time-sync) - **ps5-date-time-sync**
 - [quer3q / ps5-dump-forge](https://github.com/quer3q/ps5-dump-forge) - **ps5-dump-forge**
 - [Marice / ps5-exporter](https://github.com/Marice/ps5-exporter) - **ps5-exporter**
+- [corgan2222 / PS5-Free-Radio-FM](https://github.com/corgan2222/PS5-Free-Radio-FM) - **PS5 Free Radio FM**
 - [Swordpdf / ps5-fgng](https://github.com/Swordpdf/ps5-fgng) - **PS5 FGNG**
 - [Swordpdf / ps5-fgng](https://github.com/Swordpdf/ps5-fgng) - **PS5 FGNG (LSFG 4)**
 - [Marice / ps5-homeassistant](https://github.com/Marice/ps5-homeassistant) - **ps5-homeassistant**
