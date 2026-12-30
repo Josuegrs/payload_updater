@@ -785,6 +785,17 @@
     "icon_url": "https://raw.githubusercontent.com/jpemendonca/PS5-Download-Manager/main/assets/launcher/icon0.png"
   },
   {
+    "id": "ps5-cleanup",
+    "name": "PS5 Cleanup",
+    "base": "https://github.com/xXBneutzerNameXx/PS5-Cleanup",
+    "repo": "xXBneutzerNameXx/PS5-Cleanup",
+    "host": "github",
+    "asset_pattern": "ps5cleanup_v.*\\.elf",
+    "category": "Utilities & Tools",
+    "description": "Clean up a jailbroken PS5 like new without reinstalling or resetting it.",
+    "icon_url": "https://raw.githubusercontent.com/xXBneutzerNameXx/PS5-Cleanup/main/bilder/sce_sys/icon0.png"
+  },
+  {
     "id": "ps5-fgng",
     "name": "PS5 FGNG",
     "base": "https://github.com/Swordpdf/ps5-fgng",

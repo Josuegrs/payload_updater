@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payload Catalog",
-  "icons_url": "icons.json?v=ad82bb6063b72b9b",
+  "icons_url": "icons.json?v=4b46a45eed75762a",
   "payloads": [
     {
       "id": "fps-monitor-panel",
@@ -1070,6 +1070,21 @@
       "description": "Download manager for PS5 with HTTP and BitTorrent support, PKG installation, and archive extraction",
       "checksum": "4dcbf2bd09dd98bd311257a4a489e5321e7b830b784912cd3fba7cd9bc5d25ff",
       "icon_key": "ps5-download-manager"
+    },
+    {
+      "id": "ps5-cleanup",
+      "name": "PS5 Cleanup",
+      "filename": "ps5cleanup_v1.9.elf",
+      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.9/ps5cleanup_v1.9.elf",
+      "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases",
+      "source_direct": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.9/ps5cleanup_v1.9.elf",
+      "details_url": "https://raw.githubusercontent.com/xXBneutzerNameXx/PS5-Cleanup/main/README.md",
+      "version": "v1.9",
+      "last_update": "2026-12-23",
+      "category": "Utilities & Tools",
+      "description": "Clean up a jailbroken PS5 like new without reinstalling or resetting it.",
+      "checksum": "991f4840dd048a7dbca6a0d03dd6c977d67cc7880c34c19f12b89c396fb76367",
+      "icon_key": "ps5-cleanup"
     },
     {
       "id": "ps5-fgng",
