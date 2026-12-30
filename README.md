@@ -59,6 +59,7 @@ https://raw.githubusercontent.com/Josuegrs/payload_updater/main/payloads-extra.j
 - [Pharaoh2k / kstuff-ng-p2k](https://github.com/Pharaoh2k/kstuff-ng-p2k) - **kstuff-ng-p2k**
 - [itsPLK / PS5-Lapy-JB-Daemon](https://github.com/itsPLK/PS5-Lapy-JB-Daemon) - **Lapy-JB-Daemon**
 - [ZiZc3 / LiveShell](https://github.com/ZiZc3/LiveShell) - **LiveShell**
+- [arwebSE / LibrePadPS5](https://github.com/arwebSE/LibrePadPS5) - **LibrePadPS5**
 - [Lilpez / LPZ-Framegen](https://github.com/Lilpez/LPZ-Framegen) - **LPZ Framegen**
 - [drakmor / nanoDNS](https://github.com/drakmor/nanoDNS) - **nanoDNS**
 - [gasb07 / NeoEnabler](https://github.com/gasb07/NeoEnabler) - **NeoEnabler**

@@ -524,6 +524,17 @@
     "description": "Animated backgrounds for the PS5 home screen"
   },
   {
+    "id": "librepadps5",
+    "name": "LibrePadPS5",
+    "base": "https://github.com/arwebSE/LibrePadPS5",
+    "repo": "arwebSE/LibrePadPS5",
+    "host": "github",
+    "asset_pattern": "LibrePadPS5\\.elf",
+    "category": "Utilities & Tools",
+    "description": "Use configurable USB and opt-in Bluetooth controllers on PS5, with a LAN dashboard.",
+    "icon_url": "https://raw.githubusercontent.com/arwebSE/LibrePadPS5/main/web/dist/favicon.svg"
+  },
+  {
     "id": "playtime",
     "name": "PlayTime",
     "base": "https://github.com/ghost1372/PlayTime",

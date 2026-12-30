@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payload Catalog",
-  "icons_url": "icons.json?v=a1e2c468c2ceab14",
+  "icons_url": "icons.json?v=b7878849021821dd",
   "payloads": [
     {
       "id": "fps-monitor-panel",
@@ -724,6 +724,20 @@
       "description": "Animated backgrounds for the PS5 home screen",
       "checksum": "c16ddbdf5e84698281a5a18b48be4b1d3d9e153e704bcb6b8eaabe2c27fe95eb",
       "icon_key": "liveshell"
+    },
+    {
+      "id": "librepadps5",
+      "name": "LibrePadPS5",
+      "filename": "LibrePadPS5.elf",
+      "url": "https://github.com/arwebSE/LibrePadPS5/releases/download/v1.1.6/LibrePadPS5.elf",
+      "source": "https://github.com/arwebSE/LibrePadPS5/releases",
+      "source_direct": "https://github.com/arwebSE/LibrePadPS5/releases/download/v1.1.6/LibrePadPS5.elf",
+      "version": "v1.1.6",
+      "last_update": "2026-10-20",
+      "category": "Utilities & Tools",
+      "description": "Use configurable USB and opt-in Bluetooth controllers on PS5, with a LAN dashboard.",
+      "checksum": "9feabb53297aed906d7f7583829d9224dca56f42f41b65057150b5970cc13e8e",
+      "icon_key": "librepadps5"
     },
     {
       "id": "playtime",
