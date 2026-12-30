@@ -269,7 +269,7 @@
     },
     {
       "id": "kstuff-ng",
-      "name": "kstuff-ng",
+      "name": "kstuff-ng (13.60 and below)",
       "filename": "kstuff.elf",
       "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff.elf",
       "source": "https://github.com/EchoStretch/kstuff-ng/releases",
@@ -279,6 +279,20 @@
       "category": "System & Jailbreak",
       "description": "Kstuff-NG payload for PS5 firmware 1.00 to 13.60",
       "checksum": "6dc551d67cbdf35fcaa5bf7f6f23c69e41b0304ebad8f32c5c5a19f1563663e3",
+      "icon_key": "kstuff-ng"
+    },
+    {
+      "id": "kstuff-ng-14xx",
+      "name": "kstuff-ng (14.xx)",
+      "filename": "kstuff-14xx.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff-14xx.elf",
+      "source": "https://github.com/EchoStretch/kstuff-ng/releases",
+      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff-14xx.elf",
+      "version": "v1.06",
+      "last_update": "2026-12-26",
+      "category": "System & Jailbreak",
+      "description": "Kstuff-NG payload for PS5 firmware 14.00 to 14.42",
+      "checksum": "4774ca67f714d2ea2e26b7cd24f59ea949ecf51ecd3545908e84b903046df002",
       "icon_key": "kstuff-ng"
     },
     {

@@ -46,7 +46,8 @@ https://raw.githubusercontent.com/Josuegrs/payload_updater/main/payloads-extra.j
 - [ps5-payload-dev / klogsrv](https://github.com/ps5-payload-dev/klogsrv) - **klogsrv**
 - [quer3q / kraken-mount](https://github.com/quer3q/kraken-mount) - **Kraken Mount**
 - [EchoStretch / kstuff-lite](https://github.com/EchoStretch/kstuff-lite) - **kstuff-lite**
-- [EchoStretch / kstuff-ng](https://github.com/EchoStretch/kstuff-ng) - **kstuff-ng**
+- [EchoStretch / kstuff-ng](https://github.com/EchoStretch/kstuff-ng) - **kstuff-ng (13.60 and below)**
+- [EchoStretch / kstuff-ng](https://github.com/EchoStretch/kstuff-ng) - **kstuff-ng (14.xx)**
 - [Pharaoh2k / kstuff-ng-p2k](https://github.com/Pharaoh2k/kstuff-ng-p2k) - **kstuff-ng-p2k**
 - [itsPLK / PS5-Lapy-JB-Daemon](https://github.com/itsPLK/PS5-Lapy-JB-Daemon) - **Lapy-JB-Daemon**
 - [ZiZc3 / LiveShell](https://github.com/ZiZc3/LiveShell) - **LiveShell**
