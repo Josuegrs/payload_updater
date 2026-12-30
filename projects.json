@@ -762,5 +762,16 @@
     "category": "Media & Entertainment",
     "description": "Streams PS5 audio to Bluetooth speakers and headphones with a web control page",
     "icon_url": "https://raw.githubusercontent.com/0xZ3n0x/BlueV/main/assets/icon0.png"
+  },
+  {
+    "id": "hearbridge-browser",
+    "name": "HearBridge Browser",
+    "base": "https://github.com/X-F1REBALL-X/HearBridge-Browser",
+    "repo": "X-F1REBALL-X/HearBridge-Browser",
+    "host": "github",
+    "asset_pattern": "hearbridge-browser-.*\\.elf",
+    "category": "Media & Entertainment",
+    "description": "Streams PS5 audio to browsers on the local network with volume, sound modes, and recording controls",
+    "icon_url": "https://raw.githubusercontent.com/X-F1REBALL-X/HearBridge-Browser/main/windows/assets/icon.ico"
   }
 ]

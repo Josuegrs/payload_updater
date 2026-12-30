@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payload Catalog",
-  "icons_url": "icons.json?v=0c36b1a8bbab2413",
+  "icons_url": "icons.json?v=4a0c35cbeca4e189",
   "payloads": [
     {
       "id": "fps-monitor-panel",
@@ -1111,6 +1111,20 @@
       "description": "Streams PS5 audio to Bluetooth speakers and headphones with a web control page",
       "checksum": "16b9912160119eb3a6561738a29aad03d4e549594a802734f61edbeed60358e8",
       "icon_key": "bluev"
+    },
+    {
+      "id": "hearbridge-browser",
+      "name": "HearBridge Browser",
+      "filename": "hearbridge-browser-1.0.0.elf",
+      "url": "https://github.com/X-F1REBALL-X/HearBridge-Browser/releases/download/v1.0.0/hearbridge-browser-1.0.0.elf",
+      "source": "https://github.com/X-F1REBALL-X/HearBridge-Browser/releases",
+      "source_direct": "https://github.com/X-F1REBALL-X/HearBridge-Browser/releases/download/v1.0.0/hearbridge-browser-1.0.0.elf",
+      "version": "v1.0.0",
+      "last_update": "2026-10-11",
+      "category": "Media & Entertainment",
+      "description": "Streams PS5 audio to browsers on the local network with volume, sound modes, and recording controls",
+      "checksum": "4cd1c146c5d85a3273fe7175e00f17d9603dc6b89d4c0717d545e677b435ed6f",
+      "icon_key": "hearbridge-browser"
     }
   ]
 }
