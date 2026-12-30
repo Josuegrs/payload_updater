@@ -742,6 +742,17 @@
     "description": "A companion payload that enables third-party USB and Bluetooth controllers on jailbroken PS5 consoles"
   },
   {
+    "id": "haul",
+    "name": "Haul",
+    "base": "https://github.com/Dang3rZone/Haul",
+    "repo": "Dang3rZone/Haul",
+    "host": "github",
+    "asset_pattern": "haul\\.elf",
+    "category": "Utilities & Tools",
+    "description": "A PS5 game storage and file manager for moving, backing up, and managing games across internal, M.2, USB, and network storage.",
+    "icon_url": "https://raw.githubusercontent.com/Dang3rZone/Haul/main/docs/banner.png"
+  },
+  {
     "id": "titan-core",
     "name": "TITAN CORE",
     "base": "https://github.com/devchmod/TITAN-CORE",

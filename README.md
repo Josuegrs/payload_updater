@@ -47,6 +47,7 @@ https://raw.githubusercontent.com/Josuegrs/payload_updater/main/payloads-extra.j
 - [drakmor / ftpsrv](https://github.com/drakmor/ftpsrv) - **ftpsrv-drakmor**
 - [earthonion / garlic-savemgr](https://github.com/earthonion/garlic-savemgr) - **garlic-savemgr**
 - [StonedModder / Ghostcontrol-PS5-USB-Controller-Patcher](https://github.com/StonedModder/Ghostcontrol-PS5-USB-Controller-Patcher) - **Ghostcontrol**
+- [Dang3rZone / Haul](https://github.com/Dang3rZone/Haul) - <img src="https://raw.githubusercontent.com/Dang3rZone/Haul/main/docs/banner.png" alt="Haul icon" height="24"> **Haul**
 - [X-F1REBALL-X / HearBridge-Browser](https://github.com/X-F1REBALL-X/HearBridge-Browser) - **HearBridge Browser**
 - [X-F1REBALL-X / HearBridge-PS5](https://github.com/X-F1REBALL-X/HearBridge-PS5) - **HearBridge-PS5**
 - [Euphoric-Dev / HomeHider](https://github.com/Euphoric-Dev/HomeHider) - **Home Hider**
