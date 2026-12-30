@@ -1233,6 +1233,21 @@
       "checksum": "641d805a52bc90a708908b2ea5ce687b278ed806df2bf510da1ed6d93257b38a"
     },
     {
+      "id": "elkerninostuff",
+      "name": "ElKerninoStuff",
+      "filename": "kstuff.elf",
+      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.8/kstuff.elf",
+      "source": "https://github.com/Fenix46/kstuff-ng-14.xx/releases",
+      "source_direct": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.8/kstuff.elf",
+      "version": "v0.1.8",
+      "last_update": "2026-12-29",
+      "category": "System & Jailbreak",
+      "description": "PS5 14.xx kstuff-ng continuation with no-TF patches, FPKG and FSELF support, and integrated rest-mode handling.",
+      "checksum": "01d2ae7ef4a1b4249bb17ac0ae6a6339cd2733dcc59860184d3a61b0f771a0ee",
+      "details_url": "https://raw.githubusercontent.com/Fenix46/kstuff-ng-14.xx/main/README.md",
+      "icon_key": "elkerninostuff"
+    },
+    {
       "id": "pswloader",
       "name": "PSWloader",
       "filename": "PSWloader_v1.4.22.elf",
@@ -1302,21 +1317,6 @@
       "category": "Monitoring & Debugging",
       "checksum": "4716f2e9f13bce2f914b1603ec37b175a6e2505c02201037c5f36bbbfbddb6c2",
       "icon_key": "ps5-homeassistant"
-    },
-    {
-      "id": "elkerninostuff",
-      "name": "ElKerninoStuff",
-      "filename": "kstuff.elf",
-      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.8/kstuff.elf",
-      "source": "https://github.com/Fenix46/kstuff-ng-14.xx/releases",
-      "source_direct": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.8/kstuff.elf",
-      "version": "v0.1.8",
-      "last_update": "2026-12-29",
-      "category": "System & Jailbreak",
-      "description": "PS5 14.xx kstuff-ng continuation with no-TF patches, FPKG and FSELF support, and integrated rest-mode handling.",
-      "checksum": "01d2ae7ef4a1b4249bb17ac0ae6a6339cd2733dcc59860184d3a61b0f771a0ee",
-      "details_url": "https://raw.githubusercontent.com/Fenix46/kstuff-ng-14.xx/main/README.md",
-      "icon_key": "elkerninostuff"
     }
   ]
 }
