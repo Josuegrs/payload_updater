@@ -708,5 +708,16 @@
     "asset_pattern": "vi-patch\\.elf",
     "category": "Utilities & Tools",
     "description": "PS5 payload with performance, graphics, gameplay, and gore patches for Grand Theft Auto VI"
+  },
+  {
+    "id": "vicetuner",
+    "name": "ViceTuner",
+    "base": "https://github.com/HSgod/ViceTuner",
+    "repo": "HSgod/ViceTuner",
+    "host": "github",
+    "asset_pattern": "ViceTuner_v.*\\.elf",
+    "category": "Utilities & Tools",
+    "description": "PS5 payload for GTA VI with frame generation, graphics, camera, and gameplay tuning tools",
+    "icon_url": "https://raw.githubusercontent.com/HSgod/ViceTuner/main/assets/icon.png"
   }
 ]

@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payload Catalog",
-  "icons_url": "icons.json?v=cb1ce7f6f2fd4958",
+  "icons_url": "icons.json?v=925c23dd2900d97a",
   "payloads": [
     {
       "id": "fps-monitor-panel",
@@ -1042,6 +1042,20 @@
       "category": "Utilities & Tools",
       "description": "PS5 payload with performance, graphics, gameplay, and gore patches for Grand Theft Auto VI",
       "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6"
+    },
+    {
+      "id": "vicetuner",
+      "name": "ViceTuner",
+      "filename": "ViceTuner_v2.4.4.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.4/ViceTuner_v2.4.4.elf",
+      "source": "https://github.com/HSgod/ViceTuner/releases",
+      "source_direct": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.4/ViceTuner_v2.4.4.elf",
+      "version": "v2.4.4",
+      "last_update": "2026-12-26",
+      "category": "Utilities & Tools",
+      "description": "PS5 payload for GTA VI with frame generation, graphics, camera, and gameplay tuning tools",
+      "checksum": "ec3637ce619dadb31b15e117c5bb8e8ac5e974dfebf4fa6d5f79ea151549447c",
+      "icon_key": "vicetuner"
     }
   ]
 }
