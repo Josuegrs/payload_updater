@@ -34,6 +34,7 @@ https://raw.githubusercontent.com/Josuegrs/payload_updater/main/payloads-extra.j
 - [igorwojda / ps5-disk-space-analyzer](https://github.com/igorwojda/ps5-disk-space-analyzer) - **Disk Space Analyzer**
 - [oso7735 / DriveHop](https://github.com/oso7735/DriveHop) - **DriveHop**
 - [ps5-payload-dev / elfldr](https://github.com/ps5-payload-dev/elfldr) - **elfldr**
+- [Fenix46 / kstuff-ng-14.xx](https://github.com/Fenix46/kstuff-ng-14.xx) - **ElKerninoStuff (kstuff-ng 14.xx)**
 - [etaHEN / etaHEN](https://github.com/etaHEN/etaHEN) - **etaHEN**
 - [rawalakshay / fps-monitor-panel](https://github.com/rawalakshay/fps-monitor-panel) - **FPS Monitor**
 - [ps5-payload-dev / ftpsrv](https://github.com/ps5-payload-dev/ftpsrv) - **ftpsrv**
