@@ -719,5 +719,15 @@
     "category": "Utilities & Tools",
     "description": "PS5 payload for GTA VI with frame generation, graphics, camera, and gameplay tuning tools",
     "icon_url": "https://raw.githubusercontent.com/HSgod/ViceTuner/main/assets/icon.png"
+  },
+  {
+    "id": "lpz-framegen",
+    "name": "LPZ Framegen",
+    "base": "https://github.com/Lilpez/LPZ-Framegen",
+    "repo": "Lilpez/LPZ-Framegen",
+    "host": "github",
+    "asset_pattern": "lpz_framegen\\.elf",
+    "category": "Utilities & Tools",
+    "description": "GTA VI frame generation and graphics tuning payload for base PS5 consoles (XRS, Lossless and MihawkGen)"
   }
 ]
