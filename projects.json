@@ -616,6 +616,17 @@
     "description": "PS5 helper for Orbit Play Remote Play on Mac, Windows, and Linux"
   },
   {
+    "id": "nasbridge-ps5",
+    "name": "NASBridge",
+    "base": "https://github.com/J7mbo/nasbridge-ps5",
+    "repo": "J7mbo/nasbridge-ps5",
+    "host": "github",
+    "asset_pattern": "NASBridge-.*\\.elf",
+    "category": "Networking & Servers",
+    "description": "Browse and install games from a NAS over WebDAV or SMB, with a resumable transfer queue and a PS5 dashboard.",
+    "icon_url": "https://raw.githubusercontent.com/J7mbo/nasbridge-ps5/main/app/art/icon-source.png"
+  },
+  {
     "id": "orbit-store-ps5",
     "name": "Orbit Store",
     "base": "https://github.com/saawant12/orbit-store-ps5",

@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payload Catalog",
-  "icons_url": "icons.json?v=b7878849021821dd",
+  "icons_url": "icons.json?v=b06970f88dd9fe3d",
   "payloads": [
     {
       "id": "fps-monitor-panel",
@@ -848,6 +848,21 @@
       "description": "PS5 helper for Orbit Play Remote Play on Mac, Windows, and Linux",
       "checksum": "80147c2c50c68911dd69015785d1096778deefff605b22128a80e5da3213a3f5",
       "icon_key": "orbit-play-ps5"
+    },
+    {
+      "id": "nasbridge-ps5",
+      "name": "NASBridge",
+      "filename": "NASBridge-0.8.0.elf",
+      "url": "https://github.com/J7mbo/nasbridge-ps5/releases/download/v0.8.0-beta.2/NASBridge-0.8.0.elf",
+      "source": "https://github.com/J7mbo/nasbridge-ps5/releases",
+      "source_direct": "https://github.com/J7mbo/nasbridge-ps5/releases/download/v0.8.0-beta.2/NASBridge-0.8.0.elf",
+      "details_url": "https://raw.githubusercontent.com/J7mbo/nasbridge-ps5/main/README.md",
+      "version": "v0.8.0-beta.2",
+      "last_update": "2026-11-27",
+      "category": "Networking & Servers",
+      "description": "Browse and install games from a NAS over WebDAV or SMB, with a resumable transfer queue and a PS5 dashboard.",
+      "checksum": "700dfbc8f4814978c1fd8f18b5e04f23894ef117144bd4914e7ee03e99946f3b",
+      "icon_key": "nasbridge-ps5"
     },
     {
       "id": "orbit-store-ps5",

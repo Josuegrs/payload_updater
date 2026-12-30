@@ -62,6 +62,7 @@ https://raw.githubusercontent.com/Josuegrs/payload_updater/main/payloads-extra.j
 - [arwebSE / LibrePadPS5](https://github.com/arwebSE/LibrePadPS5) - **LibrePadPS5**
 - [Lilpez / LPZ-Framegen](https://github.com/Lilpez/LPZ-Framegen) - **LPZ Framegen**
 - [drakmor / nanoDNS](https://github.com/drakmor/nanoDNS) - **nanoDNS**
+- [J7mbo / nasbridge-ps5](https://github.com/J7mbo/nasbridge-ps5) - **NASBridge**
 - [gasb07 / NeoEnabler](https://github.com/gasb07/NeoEnabler) - **NeoEnabler**
 - [ItsJokerZz / nexHEN](https://github.com/ItsJokerZz/nexHEN) - **nexHEN**
 - [diegobarbosaa / OmniPad-PS5](https://github.com/diegobarbosaa/OmniPad-PS5) - **OmniPad PS5**
