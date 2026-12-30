@@ -382,6 +382,17 @@
     "description": "ProsperoMgr"
   },
   {
+    "id": "prosperosunshine",
+    "name": "ProsperoSunshine",
+    "base": "https://github.com/Darkatek7/ProsperoSunshine",
+    "repo": "Darkatek7/ProsperoSunshine",
+    "host": "github",
+    "asset_pattern": "prospero_sunshine\\.elf",
+    "category": "Networking",
+    "description": "Stream your PS5 to Moonlight. Host only. Use one autoload entry.",
+    "icon_url": "https://raw.githubusercontent.com/Darkatek7/ProsperoSunshine/main/app/sce_sys/icon0.png"
+  },
+  {
     "id": "hearbridge-ps5",
     "name": "HearBridge-PS5",
     "base": "https://github.com/X-F1REBALL-X/HearBridge-PS5",

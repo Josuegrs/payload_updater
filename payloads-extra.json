@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payload Catalog",
-  "icons_url": "icons.json?v=5f27cd6e66175b1b",
+  "icons_url": "icons.json?v=cc1bafb3661e9ddc",
   "payloads": [
     {
       "id": "fps-monitor-panel",
@@ -531,6 +531,20 @@
       "description": "ProsperoMgr",
       "checksum": "642e132dbd4323a259a42278d32fd4f6ff8d3d74058b339ac689b5df998fb1b1",
       "icon_key": "prosperomgr"
+    },
+    {
+      "id": "prosperosunshine",
+      "name": "ProsperoSunshine",
+      "filename": "prospero_sunshine.elf",
+      "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0/prospero_sunshine.elf",
+      "source": "https://github.com/Darkatek7/ProsperoSunshine/releases",
+      "source_direct": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0/prospero_sunshine.elf",
+      "version": "v1.0.0",
+      "last_update": "2026-12-29",
+      "category": "Networking",
+      "description": "Stream your PS5 to Moonlight. Host only. Use one autoload entry.",
+      "checksum": "b0a50ad7f43cb6d19ac2c11f7990c24b22f5a4bc0df274310991351f490cac00",
+      "icon_key": "prosperosunshine"
     },
     {
       "id": "hearbridge-ps5",

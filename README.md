@@ -71,6 +71,7 @@ https://raw.githubusercontent.com/Josuegrs/payload_updater/main/payloads-extra.j
 - [X1NONs / PrefBar](https://github.com/X1NONs/PrefBar) - **PrefBar**
 - [AmineWallah / ProsperoGallery](https://github.com/AmineWallah/ProsperoGallery) - **ProsperoGallery**
 - [notmaj0r / ProsperoMgr](https://github.com/notmaj0r/ProsperoMgr) - **ProsperoMgr**
+- [Darkatek7 / ProsperoSunshine](https://github.com/Darkatek7/ProsperoSunshine) - **ProsperoSunshine**
 - [illusionyy / ps-patch-system](https://github.com/illusionyy/ps-patch-system) - **ps-patch-system**
 - [gasb07 / ps4mount](https://github.com/gasb07/ps4mount) - **PS4Mount**
 - [jpemendonca / PS5-Download-Manager](https://github.com/jpemendonca/PS5-Download-Manager) - **PS5 Download Manager**
