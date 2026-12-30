@@ -10,6 +10,36 @@
     "description": "An in-game performance overlay for jailbroken PS5 consoles, showing frame rate, frame times, temperatures and memory"
   },
   {
+    "id": "fgg-playpods",
+    "name": "FGG-PlayPods",
+    "base": "https://github.com/FGGstore/FGG-PlayPods",
+    "repo": "FGGstore/FGG-PlayPods",
+    "host": "github",
+    "asset_pattern": "fgg-playpods\\.elf",
+    "category": "Media & Entertainment",
+    "description": "Stream PS5 game audio and system sounds to Bluetooth headsets over the console’s own Bluetooth connection."
+  },
+  {
+    "id": "fgg-unpack",
+    "name": "FGG Unpack",
+    "base": "https://github.com/FGGstore/FGG-Unpack",
+    "repo": "FGGstore/FGG-Unpack",
+    "host": "github",
+    "asset_pattern": "fgg-unpack\\.elf",
+    "category": "Utilities & Tools",
+    "description": "Extract .zip and .7z archives directly on a jailbroken PS5."
+  },
+  {
+    "id": "fgg-xsense",
+    "name": "FGG-XSense",
+    "base": "https://github.com/FGGstore/FGG-XSense",
+    "repo": "FGGstore/FGG-XSense",
+    "host": "github",
+    "asset_pattern": "fgg-xsense\\.elf",
+    "category": "Utilities & Tools",
+    "description": "Use Xbox controllers on a jailbroken PS5 by exposing USB GIP gamepads as a virtual PlayStation controller."
+  },
+  {
     "id": "any-pad-ps5",
     "name": "AnyPad PS5",
     "base": "https://codeberg.org/elmonomalva0/Any-Pad-ps5",
@@ -542,6 +572,17 @@
     "asset_pattern": "ps4mount\\.elf",
     "category": "Utilities & Tools",
     "description": "Mount PS4 PKG games from USB drives on jailbroken PS5 consoles"
+  },
+  {
+    "id": "homehider",
+    "name": "Home Hider",
+    "base": "https://github.com/Euphoric-Dev/HomeHider",
+    "repo": "Euphoric-Dev/HomeHider",
+    "host": "github",
+    "asset_pattern": "HomeHider\\.elf",
+    "category": "Utilities & Tools",
+    "description": "Customize the PS5 home screen by hiding tiles, organizing games into folders, renaming apps, changing icons and backgrounds, and setting video wallpapers.",
+    "details_url": "https://raw.githubusercontent.com/Euphoric-Dev/HomeHider/main/README.md"
   },
   {
     "id": "hush",

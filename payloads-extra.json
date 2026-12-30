@@ -16,6 +16,45 @@
       "checksum": "f8b0e972926ffff408e0ebe0fb9e61195c3fdf6a8bd1370fc635cdf5aa3d757f"
     },
     {
+      "id": "fgg-playpods",
+      "name": "FGG-PlayPods",
+      "filename": "fgg-playpods.elf",
+      "url": "https://github.com/FGGstore/FGG-PlayPods/releases/download/1.0/fgg-playpods.elf",
+      "source": "https://github.com/FGGstore/FGG-PlayPods/releases",
+      "source_direct": "https://github.com/FGGstore/FGG-PlayPods/releases/download/1.0/fgg-playpods.elf",
+      "version": "1.0",
+      "last_update": "2026-09-26",
+      "category": "Media & Entertainment",
+      "description": "Stream PS5 game audio and system sounds to Bluetooth headsets over the console’s own Bluetooth connection.",
+      "checksum": "9ee1958ec24e4a927992fea9ee202f5a173756091bd3abc02ebf4d2d686211a4"
+    },
+    {
+      "id": "fgg-unpack",
+      "name": "FGG Unpack",
+      "filename": "fgg-unpack.elf",
+      "url": "https://github.com/FGGstore/FGG-Unpack/releases/download/v0.1/fgg-unpack.elf",
+      "source": "https://github.com/FGGstore/FGG-Unpack/releases",
+      "source_direct": "https://github.com/FGGstore/FGG-Unpack/releases/download/v0.1/fgg-unpack.elf",
+      "version": "v0.1",
+      "last_update": "2026-09-05",
+      "category": "Utilities & Tools",
+      "description": "Extract .zip and .7z archives directly on a jailbroken PS5.",
+      "checksum": "e8c8e57bbda31b5d16d131797aac6f83b555cae8d439b1f475c952f3d9554eff"
+    },
+    {
+      "id": "fgg-xsense",
+      "name": "FGG-XSense",
+      "filename": "fgg-xsense.elf",
+      "url": "https://github.com/FGGstore/FGG-XSense/releases/download/1.1/fgg-xsense.elf",
+      "source": "https://github.com/FGGstore/FGG-XSense/releases",
+      "source_direct": "https://github.com/FGGstore/FGG-XSense/releases/download/1.1/fgg-xsense.elf",
+      "version": "1.1",
+      "last_update": "2026-09-18",
+      "category": "Utilities & Tools",
+      "description": "Use Xbox controllers on a jailbroken PS5 by exposing USB GIP gamepads as a virtual PlayStation controller.",
+      "checksum": "55195ccb02fbdbfa002e9188b0eff72d7d2e6de6c7a1c91666f88c6c9ff0d6c0"
+    },
+    {
       "id": "any-pad-ps5",
       "name": "AnyPad PS5",
       "filename": "AnyPad-PS5-0.9.5-beta.elf",
@@ -753,6 +792,20 @@
       "description": "Mount PS4 PKG games from USB drives on jailbroken PS5 consoles",
       "checksum": "0d7bc2af52deb711caaa9bbb8eccfa882acdf72650e224d8b04be4b61ab18bed",
       "icon_key": "ps4mount"
+    },
+    {
+      "id": "homehider",
+      "name": "Home Hider",
+      "filename": "HomeHider.elf",
+      "url": "https://github.com/Euphoric-Dev/HomeHider/releases/download/RELEASE-V2.1/HomeHider.elf",
+      "source": "https://github.com/Euphoric-Dev/HomeHider/releases",
+      "source_direct": "https://github.com/Euphoric-Dev/HomeHider/releases/download/RELEASE-V2.1/HomeHider.elf",
+      "details_url": "https://raw.githubusercontent.com/Euphoric-Dev/HomeHider/main/README.md",
+      "version": "v2.1.0",
+      "last_update": "2026-10-28",
+      "category": "Utilities & Tools",
+      "description": "Customize the PS5 home screen by hiding tiles, organizing games into folders, renaming apps, changing icons and backgrounds, and setting video wallpapers.",
+      "checksum": "ba4e135e11a2528048b1b5c21c252fed450c59a156203ff765e7bbffb82265ac"
     },
     {
       "id": "hush",

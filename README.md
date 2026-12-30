@@ -38,6 +38,9 @@ https://raw.githubusercontent.com/Josuegrs/payload_updater/main/payloads-extra.j
 - [ps5-payload-dev / elfldr](https://github.com/ps5-payload-dev/elfldr) - **elfldr**
 - [Fenix46 / kstuff-ng-14.xx](https://github.com/Fenix46/kstuff-ng-14.xx) - **ElKerninoStuff (kstuff-ng 14.xx)**
 - [etaHEN / etaHEN](https://github.com/etaHEN/etaHEN) - **etaHEN**
+- [FGGstore / FGG-PlayPods](https://github.com/FGGstore/FGG-PlayPods) - **FGG-PlayPods**
+- [FGGstore / FGG-Unpack](https://github.com/FGGstore/FGG-Unpack) - **FGG Unpack**
+- [FGGstore / FGG-XSense](https://github.com/FGGstore/FGG-XSense) - **FGG-XSense**
 - [rawalakshay / fps-monitor-panel](https://github.com/rawalakshay/fps-monitor-panel) - **FPS Monitor**
 - [ps5-payload-dev / ftpsrv](https://github.com/ps5-payload-dev/ftpsrv) - **ftpsrv**
 - [drakmor / ftpsrv](https://github.com/drakmor/ftpsrv) - **ftpsrv-drakmor**
@@ -45,6 +48,7 @@ https://raw.githubusercontent.com/Josuegrs/payload_updater/main/payloads-extra.j
 - [StonedModder / Ghostcontrol-PS5-USB-Controller-Patcher](https://github.com/StonedModder/Ghostcontrol-PS5-USB-Controller-Patcher) - **Ghostcontrol**
 - [X-F1REBALL-X / HearBridge-Browser](https://github.com/X-F1REBALL-X/HearBridge-Browser) - **HearBridge Browser**
 - [X-F1REBALL-X / HearBridge-PS5](https://github.com/X-F1REBALL-X/HearBridge-PS5) - **HearBridge-PS5**
+- [Euphoric-Dev / HomeHider](https://github.com/Euphoric-Dev/HomeHider) - **Home Hider**
 - [disco-trooper / hush](https://github.com/disco-trooper/hush) - **Hush**
 - [Michele-M-Media / HYPERHEN](https://github.com/Michele-M-Media/HYPERHEN) - **HyperHEN**
 - [ps5-payload-dev / klogsrv](https://github.com/ps5-payload-dev/klogsrv) - **klogsrv**
