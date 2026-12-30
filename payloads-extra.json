@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payload Catalog",
-  "icons_url": "icons.json?v=b06970f88dd9fe3d",
+  "icons_url": "icons.json?v=ad82bb6063b72b9b",
   "payloads": [
     {
       "id": "fps-monitor-panel",
@@ -863,6 +863,21 @@
       "description": "Browse and install games from a NAS over WebDAV or SMB, with a resumable transfer queue and a PS5 dashboard.",
       "checksum": "700dfbc8f4814978c1fd8f18b5e04f23894ef117144bd4914e7ee03e99946f3b",
       "icon_key": "nasbridge-ps5"
+    },
+    {
+      "id": "omega-dashboard",
+      "name": "Omega",
+      "filename": "omega-installer.elf",
+      "url": "https://github.com/TheCriicom/omega-dashboard/releases/download/v2026.10.16.1/omega-installer.elf",
+      "source": "https://github.com/TheCriicom/omega-dashboard/releases",
+      "source_direct": "https://github.com/TheCriicom/omega-dashboard/releases/download/v2026.10.16.1/omega-installer.elf",
+      "details_url": "https://raw.githubusercontent.com/TheCriicom/omega-dashboard/main/README.md",
+      "version": "v2026.10.16.1",
+      "last_update": "2026-10-16",
+      "category": "Utilities & Tools",
+      "description": "Open-source homebrew dashboard for PS5 with a homebrew store, music, friends and party chat.",
+      "checksum": "34562f26cd6dc778ac34aff2b1d056ef69bc24720eea9cd35d503373942b1f2c",
+      "icon_key": "omega-dashboard"
     },
     {
       "id": "orbit-store-ps5",

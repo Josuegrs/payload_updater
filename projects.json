@@ -627,6 +627,17 @@
     "icon_url": "https://raw.githubusercontent.com/J7mbo/nasbridge-ps5/main/app/art/icon-source.png"
   },
   {
+    "id": "omega-dashboard",
+    "name": "Omega",
+    "base": "https://github.com/TheCriicom/omega-dashboard",
+    "repo": "TheCriicom/omega-dashboard",
+    "host": "github",
+    "asset_pattern": "omega-installer\\.elf",
+    "category": "Utilities & Tools",
+    "description": "Open-source homebrew dashboard for PS5 with a homebrew store, music, friends and party chat.",
+    "icon_url": "https://raw.githubusercontent.com/TheCriicom/omega-dashboard/main/client/sce_sys/icon0.png"
+  },
+  {
     "id": "orbit-store-ps5",
     "name": "Orbit Store",
     "base": "https://github.com/saawant12/orbit-store-ps5",

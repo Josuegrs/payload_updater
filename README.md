@@ -65,6 +65,7 @@ https://raw.githubusercontent.com/Josuegrs/payload_updater/main/payloads-extra.j
 - [J7mbo / nasbridge-ps5](https://github.com/J7mbo/nasbridge-ps5) - **NASBridge**
 - [gasb07 / NeoEnabler](https://github.com/gasb07/NeoEnabler) - **NeoEnabler**
 - [ItsJokerZz / nexHEN](https://github.com/ItsJokerZz/nexHEN) - **nexHEN**
+- [TheCriicom / omega-dashboard](https://github.com/TheCriicom/omega-dashboard) - **Omega**
 - [diegobarbosaa / OmniPad-PS5](https://github.com/diegobarbosaa/OmniPad-PS5) - **OmniPad PS5**
 - [aydencharles / onionHEN](https://github.com/aydencharles/onionHEN) - **onionHEN**
 - [saawant12 / orbit-play-ps5](https://github.com/saawant12/orbit-play-ps5) - **Orbit Play**
