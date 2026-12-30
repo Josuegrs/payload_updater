@@ -635,6 +635,17 @@
     "description": "A PS5 ELF payload that enables the Welcome Hub."
   },
   {
+    "id": "wh-bridge",
+    "name": "Welcome Hub Bridge",
+    "base": "https://github.com/geodox/ps5-wh-widgets",
+    "repo": "geodox/ps5-wh-widgets",
+    "host": "github",
+    "asset_pattern": "wh_bridge\\.elf",
+    "category": "Customization",
+    "description": "Custom native-backed widgets for the PS5 Welcome Hub, injected at runtime from a single ELF payload.",
+    "details_url": "https://raw.githubusercontent.com/geodox/ps5-wh-widgets/main/README.md"
+  },
+  {
     "id": "ps5-patchdl",
     "name": "PatchDL",
     "base": "https://github.com/knutwurst/ps5-patchdl",
@@ -644,6 +655,17 @@
     "category": "Utilities & Tools",
     "description": "Downloads and installs official updates for PS5 and PS4 games through a web interface",
     "icon": false
+  },
+  {
+    "id": "payload-manager-ng",
+    "name": "Payload Manager NG",
+    "base": "https://github.com/corgan2222/ps5-payload-manager",
+    "repo": "corgan2222/ps5-payload-manager",
+    "host": "github",
+    "asset_pattern": "pldmgr-ng_v.*\\.elf",
+    "category": "Utilities & Tools",
+    "description": "A web-based dashboard to manage, import, and automatically load payloads on your PS5.",
+    "icon_url": "https://raw.githubusercontent.com/corgan2222/ps5-payload-manager/main/assets/icon0.png"
   },
   {
     "id": "drivehop",

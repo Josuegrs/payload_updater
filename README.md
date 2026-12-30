@@ -64,6 +64,7 @@ https://raw.githubusercontent.com/Josuegrs/payload_updater/main/payloads-extra.j
 - [saawant12 / orbit-play-ps5](https://github.com/saawant12/orbit-play-ps5) - **Orbit Play**
 - [saawant12 / orbit-store-ps5](https://github.com/saawant12/orbit-store-ps5) - **Orbit Store**
 - [knutwurst / ps5-patchdl](https://github.com/knutwurst/ps5-patchdl) - **PatchDL**
+- [corgan2222 / ps5-payload-manager](https://github.com/corgan2222/ps5-payload-manager) - **Payload Manager NG**
 - [itsPLK / ps5-pkg-manager](https://github.com/itsPLK/ps5-pkg-manager) - **PKG-Manager**
 - [ramalhoboss / PlayBridge](https://github.com/ramalhoboss/PlayBridge) - **PlayBridge**
 - [ghost1372 / PlayTime](https://github.com/ghost1372/PlayTime) - **PlayTime**
@@ -110,4 +111,5 @@ https://raw.githubusercontent.com/Josuegrs/payload_updater/main/payloads-extra.j
 - [itsPLK / ps5-webkit-autoloader](https://github.com/itsPLK/ps5-webkit-autoloader) - **WebKit-Autoloader-Installer**
 - [ps5-payload-dev / websrv](https://github.com/ps5-payload-dev/websrv) - **websrv**
 - [ghost1372 / WelcomeHubActivator](https://github.com/ghost1372/WelcomeHubActivator) - **WelcomeHubActivator**
+- [geodox / ps5-wh-widgets](https://github.com/geodox/ps5-wh-widgets) - **Welcome Hub Bridge**
 - [seregonwar / zftpd](https://github.com/seregonwar/zftpd) - **zftpd**

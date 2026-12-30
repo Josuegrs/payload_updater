@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payload Catalog",
-  "icons_url": "icons.json?v=f927b22a306430c4",
+  "icons_url": "icons.json?v=a1e2c468c2ceab14",
   "payloads": [
     {
       "id": "fps-monitor-panel",
@@ -879,6 +879,20 @@
       "icon_key": "welcomehubactivator"
     },
     {
+      "id": "wh-bridge",
+      "name": "Welcome Hub Bridge",
+      "filename": "wh_bridge.elf",
+      "url": "https://github.com/geodox/ps5-wh-widgets/releases/download/26.12.22a-beta/wh_bridge.elf",
+      "source": "https://github.com/geodox/ps5-wh-widgets/releases",
+      "source_direct": "https://github.com/geodox/ps5-wh-widgets/releases/download/26.12.22a-beta/wh_bridge.elf",
+      "details_url": "https://raw.githubusercontent.com/geodox/ps5-wh-widgets/main/README.md",
+      "version": "26.12.22a-beta",
+      "last_update": "2026-12-22",
+      "category": "Customization",
+      "description": "Custom native-backed widgets for the PS5 Welcome Hub, injected at runtime from a single ELF payload.",
+      "checksum": "875c2be5bb26c63cf9dc4852d56f0c91cf62bf964b8c66c9a24fad78af873542"
+    },
+    {
       "id": "ps5-patchdl",
       "name": "PatchDL",
       "filename": "patchdl_0.3.20.elf",
@@ -890,6 +904,20 @@
       "category": "Utilities & Tools",
       "description": "Downloads and installs official updates for PS5 and PS4 games through a web interface",
       "checksum": "8489503dbc0f66b966c6083bcec1803e66071834101c80d895334605ddb30cae"
+    },
+    {
+      "id": "payload-manager-ng",
+      "name": "Payload Manager NG",
+      "filename": "pldmgr-ng_v0.7.8.elf",
+      "url": "https://github.com/corgan2222/ps5-payload-manager/releases/download/v0.7.8/pldmgr-ng_v0.7.8.elf",
+      "source": "https://github.com/corgan2222/ps5-payload-manager/releases",
+      "source_direct": "https://github.com/corgan2222/ps5-payload-manager/releases/download/v0.7.8/pldmgr-ng_v0.7.8.elf",
+      "version": "v0.7.8",
+      "last_update": "2026-12-11",
+      "category": "Utilities & Tools",
+      "description": "A web-based dashboard to manage, import, and automatically load payloads on your PS5.",
+      "checksum": "51d2048c2cb21637759525e18423a967e1aaea33f39a04b8b816dc6201c3ed80",
+      "icon_key": "payload-manager-ng"
     },
     {
       "id": "drivehop",
