@@ -135,7 +135,7 @@
       "last_update": "2026-12-31",
       "category": "Utilities & Tools",
       "description": "PS5 save decrypt/encrypt/browse with embedded web UI.",
-      "checksum": "18a35e79cdd83ce255886abf7e2e5ada1dee1d67cdd3614fd701efaa052b363d",
+      "checksum": "7e30dc2a5f830c141bf7588f6815f8755c2503c168299946e511ec7f4e7c46a1",
       "icon_key": "garlic-savemgr"
     },
     {
@@ -1236,14 +1236,14 @@
       "id": "elkerninostuff",
       "name": "ElKerninoStuff",
       "filename": "ElKerninoStuff.elf",
-      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.9/kstuff.elf",
+      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.2.0/kstuff.elf",
       "source": "https://github.com/Fenix46/kstuff-ng-14.xx/releases",
-      "source_direct": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.9/kstuff.elf",
-      "version": "v0.1.9",
-      "last_update": "2026-12-30",
+      "source_direct": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.2.0/kstuff.elf",
+      "version": "v0.2.0",
+      "last_update": "2026-12-31",
       "category": "System & Jailbreak",
       "description": "PS5 14.xx kstuff-ng continuation with no-TF patches, FPKG and FSELF support, and integrated rest-mode handling.",
-      "checksum": "c5bcd8141fb73ff896644a597ef502380f4c5a3631ca7032f7b27b13a111117b",
+      "checksum": "07805360bf759b0761520ba1f90ba7e32347a8776b5739edc49318e1af162e68",
       "details_url": "https://raw.githubusercontent.com/Fenix46/kstuff-ng-14.xx/main/README.md",
       "icon_key": "elkerninostuff"
     },
