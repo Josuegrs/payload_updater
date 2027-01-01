@@ -323,15 +323,15 @@
     {
       "id": "kstuff-ng-p2k",
       "name": "kstuff-ng-p2k",
-      "filename": "kstuff-ng-p2k-1.06.4.elf",
-      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.4/kstuff-ng-p2k-1.06.4.elf",
+      "filename": "kstuff-ng-p2k-1.06.5.elf",
+      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.5/kstuff-ng-p2k-1.06.5.elf",
       "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases",
-      "source_direct": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.4/kstuff-ng-p2k-1.06.4.elf",
-      "version": "v1.06-p2k.4",
-      "last_update": "2026-12-31",
+      "source_direct": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.5/kstuff-ng-p2k-1.06.5.elf",
+      "version": "v1.06-p2k.5",
+      "last_update": "2027-01-01",
       "category": "System & Jailbreak",
       "description": "Kstuff-NG fork for PS5 firmware 1.00 to 14.42",
-      "checksum": "641ddeeef7ba2db8627874e73d2392121690eeed76d84ee203a7d26092cd6838"
+      "checksum": "525a4442100db8cf5ff9b1b32470554d205b5510a7243d945cffb85f3282281b"
     },
     {
       "id": "ftpsrv-drakmor",
