@@ -1263,6 +1263,20 @@
       "icon_key": "elnino-autoloader"
     },
     {
+      "id": "pswloader",
+      "name": "PSWloader",
+      "filename": "PSWloader_v1.4.4.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/PSWloader_v1.4.4.elf",
+      "source": "https://github.com/mr-Native/PSWloader/releases",
+      "source_direct": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.4/PSWloader.elf",
+      "description": "Boots a custom UEFI to run Windows 11 natively on PS5",
+      "last_update": "2026-12-31",
+      "version": "v1.4.4",
+      "category": "Loaders",
+      "checksum": "86d89ba5c9e125020a0dc596cd27b4ad00f05a6ceac1ae2c8bf54f33808471e2",
+      "icon_key": "pswloader"
+    },
+    {
       "id": "disk-space-analyzer",
       "name": "Disk Space Analyzer",
       "filename": "ps5-disk-space-analyzer_v1.7.0.elf",
@@ -1275,20 +1289,6 @@
       "category": "Files & Saves",
       "checksum": "fb2e7e7ce6a8a33ff8e1f86ba65748bfc52063c51b1ff4c80aadb94a8cd5923e",
       "icon_key": "disk-space-analyzer"
-    },
-    {
-      "id": "pswloader",
-      "name": "PSWloader",
-      "filename": "PSWloader_v1.4.22.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/PSWloader_v1.4.22.elf",
-      "source": "https://github.com/mr-Native/PSWloader/releases",
-      "source_direct": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.22/PSWloader.elf",
-      "description": "Boots a custom UEFI to run Windows 11 natively on PS5",
-      "last_update": "2026-12-26",
-      "version": "v1.4.22",
-      "category": "Loaders",
-      "checksum": "c42aed850f0d9af3c0dfb6fd0c4dd814d8f2018b55a68548a18f6df4301e334f",
-      "icon_key": "pswloader"
     },
     {
       "id": "ps5-web-browser-fullscreen",
