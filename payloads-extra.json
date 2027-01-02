@@ -128,14 +128,14 @@
       "id": "garlic-savemgr",
       "name": "garlic-savemgr",
       "filename": "garlic-savemgr.elf",
-      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.22/garlic-savemgr.elf",
+      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.23/garlic-savemgr.elf",
       "source": "https://github.com/earthonion/garlic-savemgr/releases",
-      "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.22/garlic-savemgr.elf",
-      "version": "v2.0.22",
+      "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.23/garlic-savemgr.elf",
+      "version": "v2.0.23",
       "last_update": "2027-01-01",
       "category": "Utilities & Tools",
       "description": "PS5 save decrypt/encrypt/browse with embedded web UI.",
-      "checksum": "17f226d30f02518fcccdd647f06e2773d326a70b9f54688870c5f3bc72af69c8",
+      "checksum": "1015dfaa4eaabe07c0fff935b3f2e2423a2574cc86235e54a3c9d32374b52805",
       "icon_key": "garlic-savemgr"
     },
     {
