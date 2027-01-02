@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payload Catalog",
-  "icons_url": "icons.json?v=42d22db86fefe8ac",
+  "icons_url": "icons.json?v=4c6e05535d0afe2e",
   "payloads": [
     {
       "id": "fps-monitor-panel",
