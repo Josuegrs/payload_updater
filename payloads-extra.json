@@ -962,15 +962,15 @@
     {
       "id": "ps5-patchdl",
       "name": "PatchDL",
-      "filename": "patchdl_0.3.22.elf",
-      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.22/patchdl_0.3.22.elf",
+      "filename": "patchdl_0.3.23-test1.elf",
+      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.23-test1/patchdl_0.3.23-test1.elf",
       "source": "https://github.com/knutwurst/ps5-patchdl/releases",
-      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.22/patchdl_0.3.22.elf",
-      "version": "v0.3.22",
-      "last_update": "2027-01-01",
+      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.23-test1/patchdl_0.3.23-test1.elf",
+      "version": "v0.3.23-test1",
+      "last_update": "2027-01-02",
       "category": "Utilities & Tools",
-      "description": "Downloads and installs official updates for PS5 and PS4 games through a web interface",
-      "checksum": "a5948b62e618e790a1dfa50ee8d2cc11f9922ade5d1d5570549c15157c47b22b"
+      "description": "Downloads and installs official updates for PS5 and PS4 games through a web interface (pre-release / beta)",
+      "checksum": "aa12e0fdd2282b6d314ec3844fcc47e96b1ee7cdba43d2b0dbeab201508ae275"
     },
     {
       "id": "payload-manager-ng",
