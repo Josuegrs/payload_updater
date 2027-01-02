@@ -91,10 +91,10 @@
       "source": "https://github.com/earthonion/remoteplay_unlock/releases",
       "source_direct": "https://github.com/earthonion/remoteplay_unlock/releases/download/latest/remoteplay_unlock.elf",
       "version": "latest",
-      "last_update": "2026-11-16",
+      "last_update": "2027-01-02",
       "category": "System & Jailbreak",
-      "description": "A PS5 payload that removes Remote Play restrictions on supported firmware (pre-release / beta)",
-      "checksum": "2816958bcaddb866afe7986fe328b5cff096c81d8b49ecb73e96acbdb0eebe47"
+      "description": "A PS5 payload that removes Remote Play restrictions on supported firmware",
+      "checksum": "78084756a0337a4dc459ada41108bfaea0b967aca74118339fcf1a99a5d67b6a"
     },
     {
       "id": "ps5upload",
@@ -253,15 +253,15 @@
     {
       "id": "ps5-app-dumper",
       "name": "ps5-app-dumper",
-      "filename": "ps5-app-dumper_v2.10.elf",
-      "url": "https://github.com/EchoStretch/ps5-app-dumper/releases/download/v2.10/ps5-app-dumper_v2.10.elf",
+      "filename": "ps5-app-dumper_v2.10.8.elf",
+      "url": "https://github.com/EchoStretch/ps5-app-dumper/releases/download/v2.10.8/ps5-app-dumper_v2.10.8.elf",
       "source": "https://github.com/EchoStretch/ps5-app-dumper/releases",
-      "source_direct": "https://github.com/EchoStretch/ps5-app-dumper/releases/download/v2.10/ps5-app-dumper_v2.10.elf",
-      "version": "v2.10",
-      "last_update": "2026-10-03",
+      "source_direct": "https://github.com/EchoStretch/ps5-app-dumper/releases/download/v2.10.8/ps5-app-dumper_v2.10.8.elf",
+      "version": "v2.10.8",
+      "last_update": "2027-01-02",
       "category": "Utilities & Tools",
       "description": "A small utility to dump PS5 application files from the console's pfsmnt to a connected USB storage device.",
-      "checksum": "c850f1df6f2787824d6ddeeed69ce4144e00569b32135973401c2985cfb0345b",
+      "checksum": "4bd650cdce98e68ec16cd717513144574ce3d5a497269b0fbbcb6eb8629195e0",
       "icon_key": "ps5-app-dumper"
     },
     {
@@ -755,14 +755,14 @@
       "id": "ps5-discord-ng",
       "name": "ps5-discord-ng",
       "filename": "ps5-discord-ng.elf",
-      "url": "https://github.com/geodox/ps5-discord-ng/releases/download/26.12.26b-beta/ps5-discord-ng.elf",
+      "url": "https://github.com/geodox/ps5-discord-ng/releases/download/1.0.8/ps5-discord-ng.elf",
       "source": "https://github.com/geodox/ps5-discord-ng/releases",
-      "source_direct": "https://github.com/geodox/ps5-discord-ng/releases/download/26.12.26b-beta/ps5-discord-ng.elf",
-      "version": "26.12.26b-beta",
-      "last_update": "2026-12-27",
+      "source_direct": "https://github.com/geodox/ps5-discord-ng/releases/download/1.0.8/ps5-discord-ng.elf",
+      "version": "1.0.8",
+      "last_update": "2027-01-02",
       "category": "Social",
-      "description": "Discord Game Base voice chat without PSN, native Voice Overlay, and Go Live streaming up to 4K60 with DAVE E2EE. (pre-release / beta)",
-      "checksum": "5c56b9b9ffa5a5315c7340b522c5f9e67f9d50f970097cfeae888e24a0a3e163"
+      "description": "Discord Game Base voice chat without PSN, native Voice Overlay, and Go Live streaming up to 4K60 with DAVE E2EE.",
+      "checksum": "d512c3fa545d3da73db1828e59d21c141bc614609c7efb3d6cde23fa62bbf2fe"
     },
     {
       "id": "tabshifter",
